@@ -220,15 +220,15 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 410,
-    "rank_delta_7d": -3
+    "rank": 409,
+    "rank_delta_7d": -2
   },
   "apache/kafka": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 232,
-    "rank_delta_7d": -1
+    "rank": 231,
+    "rank_delta_7d": 0
   },
   "apache/spark": {
     "delta_7d": 0,
@@ -1648,8 +1648,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 409,
-    "rank_delta_7d": 0
+    "rank": 410,
+    "rank_delta_7d": -1
   },
   "mem0ai/mem0": {
     "delta_7d": 0,
@@ -2306,8 +2306,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 231,
-    "rank_delta_7d": -1
+    "rank": 232,
+    "rank_delta_7d": -2
   },
   "python/cpython": {
     "delta_7d": 0,

@@ -11,7 +11,7 @@
     "language": "C",
     "language_color": "#555555",
     "pushed_at": "2026-11-30T17:15:27Z",
-    "stars": 4752
+    "stars": 4753
   },
   "actions/runner": {
     "avatar_url": "https://avatars.githubusercontent.com/u/44036562?v=4",
@@ -32,20 +32,20 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T22:52:39Z",
-    "stars": 30568
+    "stars": 30569
   },
   "adguardteam/adguardhome": {
     "avatar_url": "https://avatars.githubusercontent.com/u/8361145?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T16:38:40Z",
-    "stars": 38974
+    "stars": 38976
   },
   "adobe/react-spectrum": {
     "avatar_url": "https://avatars.githubusercontent.com/u/476009?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:46:56Z",
+    "pushed_at": "2026-12-01T02:02:49Z",
     "stars": 16086
   },
   "adrientorris/awesome-blazor": {
@@ -67,27 +67,27 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T05:37:14Z",
-    "stars": 40887
+    "stars": 40888
   },
   "akullpp/awesome-java": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4538351?u=e505b161676889a6042aac7381b3b9b2cc247820&v=4",
     "language": null,
     "language_color": null,
     "pushed_at": "2026-09-23T10:50:49Z",
-    "stars": 49679
+    "stars": 49680
   },
   "alacritty/alacritty": {
     "avatar_url": "https://avatars.githubusercontent.com/u/29714349?v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-18T15:50:57Z",
-    "stars": 66398
+    "stars": 66399
   },
   "alamofire/alamofire": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7774181?v=4",
     "language": "Swift",
     "language_color": "#F05138",
-    "pushed_at": "2026-12-01T00:26:59Z",
+    "pushed_at": "2026-12-01T02:15:00Z",
     "stars": 42400
   },
   "allthingssmitty/css-protips": {
@@ -123,21 +123,21 @@
     "language": "Kotlin",
     "language_color": "#A97BFF",
     "pushed_at": "2026-11-30T20:18:19Z",
-    "stars": 23595
+    "stars": 23594
   },
   "android/nowinandroid": {
     "avatar_url": "https://avatars.githubusercontent.com/u/32689599?v=4",
     "language": "Kotlin",
     "language_color": "#A97BFF",
-    "pushed_at": "2026-11-30T18:16:10Z",
+    "pushed_at": "2026-12-01T01:21:29Z",
     "stars": 22153
   },
   "angular/angular": {
     "avatar_url": "https://avatars.githubusercontent.com/u/139426?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:39:31Z",
-    "stars": 101634
+    "pushed_at": "2026-12-01T01:16:53Z",
+    "stars": 101636
   },
   "angular/angular-cli": {
     "avatar_url": "https://avatars.githubusercontent.com/u/139426?v=4",
@@ -157,15 +157,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/12101536?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:45:24Z",
-    "stars": 100442
+    "pushed_at": "2026-12-01T01:42:11Z",
+    "stars": 100443
   },
   "apache/airflow": {
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:31:50Z",
-    "stars": 47765
+    "pushed_at": "2026-12-01T01:33:53Z",
+    "stars": 47767
   },
   "apache/arrow": {
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
@@ -192,22 +192,22 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
     "language": "Java",
     "language_color": "#b07219",
-    "pushed_at": "2026-12-01T00:38:39Z",
-    "stars": 16279
+    "pushed_at": "2026-12-01T02:02:16Z",
+    "stars": 16280
   },
   "apache/echarts": {
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-25T18:39:25Z",
-    "stars": 67841
+    "stars": 67840
   },
   "apache/flink": {
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T10:06:11Z",
-    "stars": 26505
+    "stars": 26508
   },
   "apache/httpd": {
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
@@ -227,7 +227,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
     "language": "Java",
     "language_color": "#b07219",
-    "pushed_at": "2026-12-01T00:05:57Z",
+    "pushed_at": "2026-12-01T01:44:31Z",
     "stars": 34394
   },
   "apache/spark": {
@@ -242,14 +242,14 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T23:15:08Z",
-    "stars": 75747
+    "stars": 75748
   },
   "appflowy-io/appflowy": {
     "avatar_url": "https://avatars.githubusercontent.com/u/86002201?v=4",
     "language": "Dart",
     "language_color": "#00B4AB",
     "pushed_at": "2026-11-15T11:08:51Z",
-    "stars": 79817
+    "stars": 79819
   },
   "appium/appium": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3221291?v=4",
@@ -276,21 +276,21 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/115962839?v=4",
     "language": "Rust",
     "language_color": "#dea584",
-    "pushed_at": "2026-12-01T01:13:18Z",
-    "stars": 51616
+    "pushed_at": "2026-12-01T01:58:37Z",
+    "stars": 51617
   },
   "astral-sh/uv": {
     "avatar_url": "https://avatars.githubusercontent.com/u/115962839?v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T23:14:32Z",
-    "stars": 92782
+    "stars": 92783
   },
   "atuinsh/atuin": {
     "avatar_url": "https://avatars.githubusercontent.com/u/122059230?v=4",
     "language": "Rust",
     "language_color": "#dea584",
-    "pushed_at": "2026-12-01T00:01:00Z",
+    "pushed_at": "2026-12-01T01:48:14Z",
     "stars": 32750
   },
   "avajs/ava": {
@@ -305,21 +305,21 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T23:56:27Z",
-    "stars": 196939
+    "stars": 196944
   },
   "awesomedata/awesome-public-datasets": {
     "avatar_url": "https://avatars.githubusercontent.com/u/35111974?v=4",
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-30T22:42:00Z",
-    "stars": 80588
+    "stars": 80587
   },
   "axios/axios": {
     "avatar_url": "https://avatars.githubusercontent.com/u/32372333?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-30T18:54:58Z",
-    "stars": 109455
+    "stars": 109457
   },
   "babel/babel": {
     "avatar_url": "https://avatars.githubusercontent.com/u/9637642?v=4",
@@ -339,36 +339,36 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/121462774?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:15:31Z",
-    "stars": 64199
+    "pushed_at": "2026-12-01T02:14:44Z",
+    "stars": 64205
   },
   "binwiederhier/ntfy": {
     "avatar_url": "https://avatars.githubusercontent.com/u/664597?u=d20c51ed3d20cab19d2deffc58d028136229ab01&v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-27T19:54:06Z",
-    "stars": 35832
+    "stars": 35833
   },
   "biomejs/biome": {
     "avatar_url": "https://avatars.githubusercontent.com/u/140182603?v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T20:02:53Z",
-    "stars": 26276
+    "stars": 26277
   },
   "blakeblackshear/frigate": {
     "avatar_url": "https://avatars.githubusercontent.com/u/569905?u=a454086144f531389a73fbea93a7835eea06f2a1&v=4",
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T23:07:40Z",
-    "stars": 38078
+    "stars": 38083
   },
   "burntsushi/ripgrep": {
     "avatar_url": "https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-24T14:57:01Z",
-    "stars": 70582
+    "stars": 70581
   },
   "caddyserver/caddy": {
     "avatar_url": "https://avatars.githubusercontent.com/u/12955528?v=4",
@@ -382,7 +382,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-13T19:35:07Z",
-    "stars": 50511
+    "stars": 50513
   },
   "calinou/awesome-godot": {
     "avatar_url": "https://avatars.githubusercontent.com/u/180032?u=68d23e7ee9cdf810da125e8510b72f845b9dccc8&v=4",
@@ -438,14 +438,14 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T17:18:06Z",
-    "stars": 45945
+    "stars": 45946
   },
   "charmbracelet/glow": {
     "avatar_url": "https://avatars.githubusercontent.com/u/57376114?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T07:53:06Z",
-    "stars": 28267
+    "stars": 28269
   },
   "charmbracelet/gum": {
     "avatar_url": "https://avatars.githubusercontent.com/u/57376114?v=4",
@@ -480,7 +480,7 @@
     "language": "Shell",
     "language_color": "#89e051",
     "pushed_at": "2026-11-20T23:35:47Z",
-    "stars": 16862
+    "stars": 16863
   },
   "clementtsang/bottom": {
     "avatar_url": "https://avatars.githubusercontent.com/u/34804052?u=23256268c4db8684c5525f90c6eee60e26020283&v=4",
@@ -494,28 +494,28 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T14:03:27Z",
-    "stars": 47361
+    "stars": 47364
   },
   "clickhouse/clickhouse": {
     "avatar_url": "https://avatars.githubusercontent.com/u/54801242?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
-    "pushed_at": "2026-12-01T01:10:57Z",
-    "stars": 51266
+    "pushed_at": "2026-12-01T02:14:59Z",
+    "stars": 51265
   },
   "cline/cline": {
     "avatar_url": "https://avatars.githubusercontent.com/u/184127137?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T23:42:37Z",
-    "stars": 72013
+    "stars": 72015
   },
   "cloudflare/cloudflared": {
     "avatar_url": "https://avatars.githubusercontent.com/u/314135?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T16:40:28Z",
-    "stars": 16833
+    "stars": 16834
   },
   "cockpit-project/cockpit": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5765104?v=4",
@@ -549,14 +549,14 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/166579949?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-11-30T23:40:19Z",
-    "stars": 149372
+    "pushed_at": "2026-12-01T02:10:46Z",
+    "stars": 149378
   },
   "conn3xorg/conn3x": {
     "avatar_url": "https://avatars.githubusercontent.com/u/347233217?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T00:35:02Z",
+    "pushed_at": "2026-12-01T02:13:28Z",
     "stars": 11
   },
   "containerd/containerd": {
@@ -585,35 +585,35 @@
     "language": "PHP",
     "language_color": "#4F5D95",
     "pushed_at": "2026-11-30T19:04:30Z",
-    "stars": 67375
+    "stars": 67380
   },
   "crewaiinc/crewai": {
     "avatar_url": "https://avatars.githubusercontent.com/u/170677839?v=4",
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-12-01T00:24:26Z",
-    "stars": 61393
+    "stars": 61392
   },
   "crowdsecurity/crowdsec": {
     "avatar_url": "https://avatars.githubusercontent.com/u/63284097?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T17:10:29Z",
-    "stars": 15870
+    "stars": 15872
   },
   "cypress-io/cypress": {
     "avatar_url": "https://avatars.githubusercontent.com/u/8908513?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:15:58Z",
-    "stars": 51056
+    "pushed_at": "2026-12-01T02:05:49Z",
+    "stars": 51055
   },
   "d3/d3": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1562726?v=4",
     "language": "Shell",
     "language_color": "#89e051",
     "pushed_at": "2026-11-23T23:23:19Z",
-    "stars": 114058
+    "stars": 114059
   },
   "dagster-io/dagster": {
     "avatar_url": "https://avatars.githubusercontent.com/u/40032576?v=4",
@@ -634,13 +634,13 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T14:39:24Z",
-    "stars": 71902
+    "stars": 71903
   },
   "dart-lang/sdk": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1609975?v=4",
     "language": "Dart",
     "language_color": "#00B4AB",
-    "pushed_at": "2026-12-01T00:25:34Z",
+    "pushed_at": "2026-12-01T01:16:28Z",
     "stars": 11369
   },
   "data-privacy-stack/presidio": {
@@ -648,7 +648,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-28T15:37:12Z",
-    "stars": 12126
+    "stars": 12129
   },
   "davidsonfellipe/awesome-wpo": {
     "avatar_url": "https://avatars.githubusercontent.com/u/381179?u=21f528167cae25bbc1d8be300272ebb335211a05&v=4",
@@ -662,7 +662,7 @@
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T20:05:35Z",
-    "stars": 52579
+    "stars": 52581
   },
   "deepspeedai/deepspeed": {
     "avatar_url": "https://avatars.githubusercontent.com/u/74068820?v=4",
@@ -704,7 +704,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T07:16:08Z",
-    "stars": 15567
+    "stars": 15568
   },
   "django/django": {
     "avatar_url": "https://avatars.githubusercontent.com/u/27804?v=4",
@@ -724,7 +724,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/42156961?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T01:13:19Z",
+    "pushed_at": "2026-12-01T01:36:16Z",
     "stars": 25022
   },
   "dotnet/aspnetcore": {
@@ -738,14 +738,14 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
     "language": "C#",
     "language_color": "#7355dd",
-    "pushed_at": "2026-12-01T01:15:56Z",
+    "pushed_at": "2026-12-01T02:15:55Z",
     "stars": 23319
   },
   "dotnet/runtime": {
     "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
     "language": "C#",
     "language_color": "#7355dd",
-    "pushed_at": "2026-11-30T22:22:33Z",
+    "pushed_at": "2026-12-01T02:07:20Z",
     "stars": 18476
   },
   "drizzle-team/drizzle-orm": {
@@ -767,13 +767,13 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T19:27:03Z",
-    "stars": 402665
+    "stars": 402677
   },
   "electron/electron": {
     "avatar_url": "https://avatars.githubusercontent.com/u/13409222?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
-    "pushed_at": "2026-11-30T23:59:15Z",
+    "pushed_at": "2026-12-01T02:12:25Z",
     "stars": 124220
   },
   "element-hq/synapse": {
@@ -801,7 +801,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/1253363?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T21:43:04Z",
+    "pushed_at": "2026-12-01T01:55:02Z",
     "stars": 22565
   },
   "emilkowalski/sonner": {
@@ -809,13 +809,13 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-08-10T11:13:03Z",
-    "stars": 13363
+    "stars": 13366
   },
   "ente/ente": {
     "avatar_url": "https://avatars.githubusercontent.com/u/64603161?v=4",
     "language": "Dart",
     "language_color": "#00B4AB",
-    "pushed_at": "2026-11-30T23:41:32Z",
+    "pushed_at": "2026-12-01T02:02:11Z",
     "stars": 30681
   },
   "eslint/eslint": {
@@ -830,7 +830,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T17:32:56Z",
-    "stars": 52686
+    "stars": 52687
   },
   "evanw/esbuild": {
     "avatar_url": "https://avatars.githubusercontent.com/u/406394?u=311ddafa2f676e0b821384e18b05f0f4e08bcacc&v=4",
@@ -844,21 +844,21 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T18:15:07Z",
-    "stars": 136627
+    "stars": 136631
   },
   "expo/expo": {
     "avatar_url": "https://avatars.githubusercontent.com/u/12504344?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:17:39Z",
-    "stars": 53890
+    "pushed_at": "2026-12-01T02:08:41Z",
+    "stars": 53891
   },
   "expressjs/express": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5658226?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-19T17:49:18Z",
-    "stars": 69738
+    "stars": 69741
   },
   "fail2ban/fail2ban": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1087378?v=4",
@@ -879,7 +879,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-24T11:14:37Z",
-    "stars": 105122
+    "stars": 105124
   },
   "fastify/fastify": {
     "avatar_url": "https://avatars.githubusercontent.com/u/24939410?v=4",
@@ -907,28 +907,28 @@
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-30T06:36:17Z",
-    "stars": 74707
+    "stars": 74711
   },
   "filosottile/age": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1225294?u=f9186107b90a6f746f8e7192ee7b1d5a68f4ab07&v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-11-30T21:20:46Z",
-    "stars": 24573
+    "pushed_at": "2026-12-01T01:57:18Z",
+    "stars": 24574
   },
   "fleetdm/fleet": {
     "avatar_url": "https://avatars.githubusercontent.com/u/70264713?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T01:08:57Z",
-    "stars": 7290
+    "pushed_at": "2026-12-01T01:54:06Z",
+    "stars": 7291
   },
   "flutter/flutter": {
     "avatar_url": "https://avatars.githubusercontent.com/u/14101776?v=4",
     "language": "Dart",
     "language_color": "#00B4AB",
-    "pushed_at": "2026-12-01T00:59:06Z",
-    "stars": 181502
+    "pushed_at": "2026-12-01T01:36:23Z",
+    "stars": 181504
   },
   "fluxcd/flux2": {
     "avatar_url": "https://avatars.githubusercontent.com/u/52158677?v=4",
@@ -942,14 +942,14 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-12-01T00:05:26Z",
-    "stars": 1307
+    "stars": 1308
   },
   "frenck/awesome-home-assistant": {
     "avatar_url": "https://avatars.githubusercontent.com/u/195327?u=c0f88e376380f7a811559aa54d5096a66f6d3488&v=4",
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T09:51:53Z",
-    "stars": 8730
+    "stars": 8731
   },
   "garris/backstopjs": {
     "avatar_url": "https://avatars.githubusercontent.com/u/447033?u=080bb2747c3506f434292524c395e06b3a8713a0&v=4",
@@ -991,35 +991,35 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T16:55:16Z",
-    "stars": 23933
+    "stars": 23934
   },
   "ggml-org/llama.cpp": {
     "avatar_url": "https://avatars.githubusercontent.com/u/134263123?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-12-01T01:12:34Z",
-    "stars": 136807
+    "stars": 136818
   },
   "ggml-org/whisper.cpp": {
     "avatar_url": "https://avatars.githubusercontent.com/u/134263123?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-11-30T14:28:28Z",
-    "stars": 55713
+    "stars": 55717
   },
   "ghostty-org/ghostty": {
     "avatar_url": "https://avatars.githubusercontent.com/u/169223740?v=4",
     "language": "Zig",
     "language_color": "#ec915c",
     "pushed_at": "2026-11-30T21:19:11Z",
-    "stars": 64649
+    "stars": 64651
   },
   "gin-gonic/gin": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7894478?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-28T07:49:37Z",
-    "stars": 89638
+    "stars": 89637
   },
   "git-tips/tips": {
     "avatar_url": "https://avatars.githubusercontent.com/u/13345927?v=4",
@@ -1040,7 +1040,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-25T04:13:57Z",
-    "stars": 31455
+    "stars": 31457
   },
   "glanceapp/glance": {
     "avatar_url": "https://avatars.githubusercontent.com/u/159397742?v=4",
@@ -1060,7 +1060,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/82976448?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:15:04Z",
+    "pushed_at": "2026-12-01T01:49:15Z",
     "stars": 26522
   },
   "gofiber/fiber": {
@@ -1075,7 +1075,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T14:44:19Z",
-    "stars": 90604
+    "stars": 90605
   },
   "golang/go": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4314092?v=4",
@@ -1095,8 +1095,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/161781182?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T19:19:52Z",
-    "stars": 109448
+    "pushed_at": "2026-12-01T01:36:53Z",
+    "stars": 109451
   },
   "google/googletest": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1342004?v=4",
@@ -1117,13 +1117,13 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-25T13:52:47Z",
-    "stars": 31247
+    "stars": 31248
   },
   "grafana/grafana": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7195757?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T01:09:12Z",
+    "pushed_at": "2026-12-01T01:33:54Z",
     "stars": 78358
   },
   "grafana/k6": {
@@ -1145,7 +1145,7 @@
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-11-30T22:10:25Z",
-    "stars": 45473
+    "stars": 45474
   },
   "hasura/graphql-engine": {
     "avatar_url": "https://avatars.githubusercontent.com/u/13966722?v=4",
@@ -1194,7 +1194,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-12-01T01:08:42Z",
-    "stars": 92577
+    "stars": 92580
   },
   "honojs/hono": {
     "avatar_url": "https://avatars.githubusercontent.com/u/98495527?v=4",
@@ -1214,8 +1214,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/25720743?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:08:07Z",
-    "stars": 169441
+    "pushed_at": "2026-12-01T02:04:02Z",
+    "stars": 169444
   },
   "iconify/iconify": {
     "avatar_url": "https://avatars.githubusercontent.com/u/50354982?v=4",
@@ -1242,15 +1242,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/109746326?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T21:51:38Z",
-    "stars": 120559
+    "pushed_at": "2026-12-01T02:15:48Z",
+    "stars": 120562
   },
   "infisical/infisical": {
     "avatar_url": "https://avatars.githubusercontent.com/u/107880645?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:14:13Z",
-    "stars": 30916
+    "pushed_at": "2026-12-01T02:13:01Z",
+    "stars": 30919
   },
   "influxdata/influxdb": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5713248?v=4",
@@ -1271,7 +1271,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T17:08:59Z",
-    "stars": 17179
+    "stars": 17180
   },
   "ionic-team/ionic-framework": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3171503?v=4",
@@ -1292,7 +1292,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-12-01T01:11:43Z",
-    "stars": 38544
+    "stars": 38545
   },
   "jakewharton/timber": {
     "avatar_url": "https://avatars.githubusercontent.com/u/66577?v=4",
@@ -1312,7 +1312,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/58486408?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:11:09Z",
+    "pushed_at": "2026-12-01T02:11:57Z",
     "stars": 36703
   },
   "jaywcjlove/awesome-mac": {
@@ -1320,7 +1320,7 @@
     "language": "Swift",
     "language_color": "#F05138",
     "pushed_at": "2026-11-30T08:30:31Z",
-    "stars": 119933
+    "stars": 119942
   },
   "jekyll/jekyll": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3083652?v=4",
@@ -1334,14 +1334,14 @@
     "language": "C#",
     "language_color": "#7355dd",
     "pushed_at": "2026-11-30T19:06:36Z",
-    "stars": 59948
+    "stars": 59947
   },
   "jenkinsci/jenkins": {
     "avatar_url": "https://avatars.githubusercontent.com/u/107424?v=4",
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T23:33:32Z",
-    "stars": 26834
+    "stars": 26833
   },
   "jesseduffield/lazygit": {
     "avatar_url": "https://avatars.githubusercontent.com/u/8456633?u=1183e9d1442669992861877a4f313b51e3bbd119&v=4",
@@ -1362,7 +1362,7 @@
     "language": "Kotlin",
     "language_color": "#A97BFF",
     "pushed_at": "2026-11-30T23:42:10Z",
-    "stars": 19507
+    "stars": 19508
   },
   "jgthms/bulma": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1254808?u=1d9df343bac6f57e7bff85f0074aac2de34f5dcc&v=4",
@@ -1383,7 +1383,7 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-12-01T00:30:50Z",
-    "stars": 60102
+    "stars": 60104
   },
   "juanfont/headscale": {
     "avatar_url": "https://avatars.githubusercontent.com/u/181059?u=56e87e3bf1145a99035e3ef576bc8c099214ac70&v=4",
@@ -1397,7 +1397,7 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-02T22:25:55Z",
-    "stars": 75289
+    "stars": 75290
   },
   "junegunn/fzf": {
     "avatar_url": "https://avatars.githubusercontent.com/u/700826?u=87fd13567f3f42579881c1c8c74760d0a3c276a5&v=4",
@@ -1432,7 +1432,7 @@
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-30T15:51:19Z",
-    "stars": 27909
+    "stars": 27908
   },
   "keras-team/keras": {
     "avatar_url": "https://avatars.githubusercontent.com/u/34455048?v=4",
@@ -1453,14 +1453,14 @@
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T22:23:32Z",
-    "stars": 38143
+    "stars": 38145
   },
   "koajs/koa": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5055057?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-29T23:50:17Z",
-    "stars": 35682
+    "stars": 35681
   },
   "koalaman/shellcheck": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2818758?u=40d36e49d938fda80abd46d6347b9bace1f73dd4&v=4",
@@ -1474,7 +1474,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T10:24:06Z",
-    "stars": 40201
+    "stars": 40203
   },
   "kong/kong": {
     "avatar_url": "https://avatars.githubusercontent.com/u/962416?v=4",
@@ -1488,7 +1488,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T21:32:42Z",
-    "stars": 35926
+    "stars": 35927
   },
   "ktorio/ktor": {
     "avatar_url": "https://avatars.githubusercontent.com/u/28214161?v=4",
@@ -1502,7 +1502,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-27T07:00:48Z",
-    "stars": 129418
+    "stars": 129419
   },
   "labstack/echo": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2624634?v=4",
@@ -1515,22 +1515,22 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/126733545?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:51:16Z",
-    "stars": 150204
+    "pushed_at": "2026-12-01T02:11:19Z",
+    "stars": 150208
   },
   "langchain-ai/langgraph": {
     "avatar_url": "https://avatars.githubusercontent.com/u/126733545?v=4",
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T19:13:38Z",
-    "stars": 45625
+    "stars": 45626
   },
   "langfuse/langfuse": {
     "avatar_url": "https://avatars.githubusercontent.com/u/134601687?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T20:27:28Z",
-    "stars": 38022
+    "stars": 38024
   },
   "laravel/framework": {
     "avatar_url": "https://avatars.githubusercontent.com/u/958072?v=4",
@@ -1551,7 +1551,7 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-09-26T11:31:51Z",
-    "stars": 6695
+    "stars": 6696
   },
   "locustio/locust": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2641063?v=4",
@@ -1572,14 +1572,14 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-12-01T00:05:19Z",
-    "stars": 95063
+    "stars": 95064
   },
   "lukasz-madon/awesome-remote-job": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1547923?u=6878f1e526ccb98090bc9a07065918bbfc5cbb3b&v=4",
     "language": null,
     "language_color": null,
     "pushed_at": "2026-09-21T15:00:51Z",
-    "stars": 51368
+    "stars": 51369
   },
   "lysine-dev/okhttp": {
     "avatar_url": "https://avatars.githubusercontent.com/u/265085928?v=4",
@@ -1600,13 +1600,13 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-28T14:49:20Z",
-    "stars": 32041
+    "stars": 32043
   },
   "mariadb/server": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4739304?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
-    "pushed_at": "2026-12-01T01:10:58Z",
+    "pushed_at": "2026-12-01T01:54:50Z",
     "stars": 8677
   },
   "material-components/material-web": {
@@ -1621,7 +1621,7 @@
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-23T22:27:32Z",
-    "stars": 21788
+    "stars": 21789
   },
   "matteocrippa/awesome-swift": {
     "avatar_url": "https://avatars.githubusercontent.com/u/475463?u=ba860f7ff503a83aeb273a3c16a07d338ff31ba0&v=4",
@@ -1642,14 +1642,14 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-27T15:43:44Z",
-    "stars": 69767
+    "stars": 69774
   },
   "mermaid-js/mermaid": {
     "avatar_url": "https://avatars.githubusercontent.com/u/57169982?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T20:11:43Z",
-    "stars": 91312
+    "stars": 91313
   },
   "meta/docusaurus": {
     "avatar_url": "https://avatars.githubusercontent.com/u/69631?v=4",
@@ -1670,7 +1670,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-07T00:14:01Z",
-    "stars": 199164
+    "stars": 199167
   },
   "microsoft/monaco-editor": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
@@ -1684,21 +1684,21 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T23:36:03Z",
-    "stars": 101430
+    "stars": 101433
   },
   "microsoft/typescript": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-12-01T00:58:22Z",
-    "stars": 111949
+    "stars": 111951
   },
   "microsoft/vscode": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:15:48Z",
-    "stars": 195911
+    "pushed_at": "2026-12-01T02:14:01Z",
+    "stars": 195913
   },
   "mikefarah/yq": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1151925?v=4",
@@ -1711,7 +1711,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/51735404?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T01:12:24Z",
+    "pushed_at": "2026-12-01T02:08:26Z",
     "stars": 46771
   },
   "mitmproxy/mitmproxy": {
@@ -1719,7 +1719,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-23T11:00:13Z",
-    "stars": 47272
+    "stars": 47273
   },
   "mjhea0/awesome-fastapi": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2018167?v=4",
@@ -1774,7 +1774,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/49429147?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T19:52:02Z",
+    "pushed_at": "2026-12-01T02:03:06Z",
     "stars": 8507
   },
   "motiondivision/motion": {
@@ -1782,14 +1782,14 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T18:51:26Z",
-    "stars": 35882
+    "stars": 35886
   },
   "mrdoob/three.js": {
     "avatar_url": "https://avatars.githubusercontent.com/u/97088?u=95046da3776175b5f3d1ad2137704cd123e04d9e&v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
-    "pushed_at": "2026-12-01T00:24:44Z",
-    "stars": 119899
+    "pushed_at": "2026-12-01T01:52:42Z",
+    "stars": 119900
   },
   "mswjs/msw": {
     "avatar_url": "https://avatars.githubusercontent.com/u/64637271?v=4",
@@ -1810,14 +1810,14 @@
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-24T10:14:02Z",
-    "stars": 91962
+    "stars": 91963
   },
   "mysql/mysql-server": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2452804?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-11-26T07:12:49Z",
-    "stars": 12539
+    "stars": 12540
   },
   "nagiosenterprises/nagioscore": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5666660?v=4",
@@ -1845,7 +1845,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-12-01T00:54:51Z",
-    "stars": 77208
+    "stars": 77211
   },
   "netbirdio/netbird": {
     "avatar_url": "https://avatars.githubusercontent.com/u/100464677?v=4",
@@ -1859,21 +1859,21 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-12-01T00:18:48Z",
-    "stars": 81720
+    "stars": 81721
   },
   "nextcloud/server": {
     "avatar_url": "https://avatars.githubusercontent.com/u/19211038?v=4",
     "language": "PHP",
     "language_color": "#4F5D95",
     "pushed_at": "2026-12-01T00:40:05Z",
-    "stars": 37689
+    "stars": 37690
   },
   "nginx/nginx": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1412239?v=4",
     "language": "C",
     "language_color": "#555555",
     "pushed_at": "2026-11-27T15:22:15Z",
-    "stars": 34019
+    "stars": 34024
   },
   "nginxproxymanager/nginx-proxy-manager": {
     "avatar_url": "https://avatars.githubusercontent.com/u/88089605?v=4",
@@ -1894,13 +1894,13 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-12-01T00:54:57Z",
-    "stars": 124085
+    "stars": 124088
   },
   "nrwl/nx": {
     "avatar_url": "https://avatars.githubusercontent.com/u/23692104?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T23:34:34Z",
+    "pushed_at": "2026-12-01T01:44:09Z",
     "stars": 29498
   },
   "nushell/nushell": {
@@ -1942,8 +1942,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/151674099?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-11-30T23:19:47Z",
-    "stars": 188654
+    "pushed_at": "2026-12-01T02:05:42Z",
+    "stars": 188656
   },
   "onevcat/kingfisher": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1019875?u=34477b070af505986e26066dfa6a5d2d64f319b6&v=4",
@@ -1956,7 +1956,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/49998002?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T01:09:39Z",
+    "pushed_at": "2026-12-01T02:15:23Z",
     "stars": 7824
   },
   "open-webui/open-webui": {
@@ -1964,14 +1964,14 @@
     "language": "Svelte",
     "language_color": "#ff3e00",
     "pushed_at": "2026-12-01T00:38:57Z",
-    "stars": 159907
+    "stars": 159910
   },
   "openai/codex": {
     "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
     "language": "Rust",
     "language_color": "#dea584",
-    "pushed_at": "2026-12-01T00:41:27Z",
-    "stars": 136901
+    "pushed_at": "2026-12-01T01:51:11Z",
+    "stars": 136909
   },
   "openai/openai-python": {
     "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
@@ -1985,14 +1985,14 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-08-31T17:19:19Z",
-    "stars": 113857
+    "stars": 113858
   },
   "openbao/openbao": {
     "avatar_url": "https://avatars.githubusercontent.com/u/152585220?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T08:36:33Z",
-    "stars": 9341
+    "stars": 9343
   },
   "opencv/opencv": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5009934?v=4",
@@ -2005,8 +2005,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/225919603?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:18:57Z",
-    "stars": 94635
+    "pushed_at": "2026-12-01T01:59:36Z",
+    "stars": 94643
   },
   "openscap/openscap": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7439934?v=4",
@@ -2034,13 +2034,13 @@
     "language": "C",
     "language_color": "#555555",
     "pushed_at": "2026-11-30T07:21:20Z",
-    "stars": 31587
+    "stars": 31588
   },
   "openvoxproject/openvox": {
     "avatar_url": "https://avatars.githubusercontent.com/u/188505547?v=4",
     "language": "Ruby",
     "language_color": "#701516",
-    "pushed_at": "2026-11-30T21:49:13Z",
+    "pushed_at": "2026-12-01T01:39:46Z",
     "stars": 216
   },
   "osquery/osquery": {
@@ -2069,14 +2069,14 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T22:27:15Z",
-    "stars": 50684
+    "stars": 50685
   },
   "paperless-ngx/paperless-ngx": {
     "avatar_url": "https://avatars.githubusercontent.com/u/99562962?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:13:03Z",
-    "stars": 48828
+    "pushed_at": "2026-12-01T02:14:55Z",
+    "stars": 48829
   },
   "parcel-bundler/parcel": {
     "avatar_url": "https://avatars.githubusercontent.com/u/32607881?v=4",
@@ -2104,7 +2104,7 @@
     "language": "Clojure",
     "language_color": "#db5855",
     "pushed_at": "2026-11-30T22:39:05Z",
-    "stars": 62970
+    "stars": 62976
   },
   "perl/perl5": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3585411?v=4",
@@ -2138,7 +2138,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/11855343?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T00:33:40Z",
+    "pushed_at": "2026-12-01T02:03:42Z",
     "stars": 40796
   },
   "pixijs/pixijs": {
@@ -2152,7 +2152,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/54802774?v=4",
     "language": "Elixir",
     "language_color": "#6e4a7e",
-    "pushed_at": "2026-12-01T00:56:06Z",
+    "pushed_at": "2026-12-01T01:48:07Z",
     "stars": 29979
   },
   "pmndrs/zustand": {
@@ -2166,7 +2166,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/21320719?v=4",
     "language": "Rust",
     "language_color": "#dea584",
-    "pushed_at": "2026-12-01T01:12:21Z",
+    "pushed_at": "2026-12-01T02:06:43Z",
     "stars": 37191
   },
   "podman-container-tools/podman": {
@@ -2243,7 +2243,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/17219288?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:05:25Z",
+    "pushed_at": "2026-12-01T02:08:03Z",
     "stars": 47813
   },
   "projectdiscovery/nuclei": {
@@ -2251,7 +2251,7 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T13:47:02Z",
-    "stars": 33464
+    "stars": 33465
   },
   "prometheus/node_exporter": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3380462?v=4",
@@ -2279,7 +2279,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T15:26:21Z",
-    "stars": 95921
+    "stars": 95922
   },
   "pytest-dev/pytest": {
     "avatar_url": "https://avatars.githubusercontent.com/u/8897583?v=4",
@@ -2299,15 +2299,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/1525981?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:55:15Z",
-    "stars": 78481
+    "pushed_at": "2026-12-01T01:31:34Z",
+    "stars": 78484
   },
   "qazbnm456/awesome-web-security": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6451933?u=c200e7dd0a1b111d422062411b4f837635178187&v=4",
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-02T14:05:42Z",
-    "stars": 14120
+    "stars": 14121
   },
   "qdrant/qdrant": {
     "avatar_url": "https://avatars.githubusercontent.com/u/73504361?v=4",
@@ -2320,7 +2320,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/52297642?v=4",
     "language": "Java",
     "language_color": "#b07219",
-    "pushed_at": "2026-12-01T01:09:18Z",
+    "pushed_at": "2026-12-01T02:06:30Z",
     "stars": 17562
   },
   "radix-ui/primitives": {
@@ -2328,7 +2328,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-10-14T21:52:47Z",
-    "stars": 19690
+    "stars": 19692
   },
   "rails/rails": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4223?v=4",
@@ -2355,8 +2355,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/22125274?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:36:23Z",
-    "stars": 44415
+    "pushed_at": "2026-12-01T02:14:16Z",
+    "stars": 44416
   },
   "react-bootstrap/react-bootstrap": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6853419?v=4",
@@ -2377,14 +2377,14 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-30T15:40:06Z",
-    "stars": 252986
+    "stars": 252989
   },
   "react/react-native": {
     "avatar_url": "https://avatars.githubusercontent.com/u/102812?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-12-01T00:24:32Z",
-    "stars": 127031
+    "stars": 127032
   },
   "reactivex/rxandroid": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6407041?v=4",
@@ -2419,7 +2419,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T22:42:14Z",
-    "stars": 27814
+    "stars": 27817
   },
   "reduxjs/redux": {
     "avatar_url": "https://avatars.githubusercontent.com/u/13142323?v=4",
@@ -2440,7 +2440,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-12-01T00:02:19Z",
-    "stars": 33521
+    "stars": 33522
   },
   "renovatebot/renovate": {
     "avatar_url": "https://avatars.githubusercontent.com/u/38656520?v=4",
@@ -2453,8 +2453,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/10073512?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-11-29T14:45:53Z",
-    "stars": 37583
+    "pushed_at": "2026-12-01T01:42:08Z",
+    "stars": 37585
   },
   "robotframework/robotframework": {
     "avatar_url": "https://avatars.githubusercontent.com/u/574284?v=4",
@@ -2482,42 +2482,42 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T01:02:47Z",
-    "stars": 17982
+    "stars": 17983
   },
   "ruby/ruby": {
     "avatar_url": "https://avatars.githubusercontent.com/u/210414?v=4",
     "language": "Ruby",
     "language_color": "#701516",
-    "pushed_at": "2026-12-01T00:55:01Z",
+    "pushed_at": "2026-12-01T02:08:18Z",
     "stars": 23881
   },
   "run-llama/llama_index": {
     "avatar_url": "https://avatars.githubusercontent.com/u/130722866?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:01:01Z",
-    "stars": 53086
+    "pushed_at": "2026-12-01T01:51:16Z",
+    "stars": 53085
   },
   "rust-lang/rust": {
     "avatar_url": "https://avatars.githubusercontent.com/u/5430905?v=4",
     "language": "Rust",
     "language_color": "#dea584",
-    "pushed_at": "2026-12-01T00:42:50Z",
-    "stars": 122683
+    "pushed_at": "2026-12-01T01:56:42Z",
+    "stars": 122688
   },
   "rust-unofficial/awesome-rust": {
     "avatar_url": "https://avatars.githubusercontent.com/u/20820960?v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T16:03:53Z",
-    "stars": 60954
+    "stars": 60956
   },
   "rustdesk/rustdesk": {
     "avatar_url": "https://avatars.githubusercontent.com/u/71636191?u=fcdfa5bbe724bd4ec02f6c3b2419ff25b7f5eb07&v=4",
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T10:40:56Z",
-    "stars": 132252
+    "stars": 132260
   },
   "saadeghi/daisyui": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7342023?u=454745ff170098ad983aa3193d727d132a425747&v=4",
@@ -2545,7 +2545,7 @@
     "language": "Python",
     "language_color": "#3572A5",
     "pushed_at": "2026-11-30T06:59:32Z",
-    "stars": 40051
+    "stars": 40052
   },
   "seleniumhq/selenium": {
     "avatar_url": "https://avatars.githubusercontent.com/u/983927?v=4",
@@ -2559,7 +2559,7 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-30T19:14:11Z",
-    "stars": 24211
+    "stars": 24212
   },
   "semaphoreui/semaphore": {
     "avatar_url": "https://avatars.githubusercontent.com/u/98574287?v=4",
@@ -2573,7 +2573,7 @@
     "language": "C",
     "language_color": "#555555",
     "pushed_at": "2026-12-01T00:02:50Z",
-    "stars": 18089
+    "stars": 18092
   },
   "sequelize/sequelize": {
     "avatar_url": "https://avatars.githubusercontent.com/u/3591786?v=4",
@@ -2587,14 +2587,14 @@
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-30T23:10:17Z",
-    "stars": 51629
+    "stars": 51631
   },
   "shadcn-ui/ui": {
     "avatar_url": "https://avatars.githubusercontent.com/u/139895814?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T12:42:44Z",
-    "stars": 129546
+    "stars": 129551
   },
   "sharkdp/bat": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4209276?u=e6c4022c315b6cbecd5968ec256f4b02885eba41&v=4",
@@ -2608,7 +2608,7 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T17:42:36Z",
-    "stars": 45304
+    "stars": 45303
   },
   "sharkdp/hyperfine": {
     "avatar_url": "https://avatars.githubusercontent.com/u/4209276?u=e6c4022c315b6cbecd5968ec256f4b02885eba41&v=4",
@@ -2636,13 +2636,13 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T11:32:56Z",
-    "stars": 47478
+    "stars": 47480
   },
   "software-mansion/react-native-reanimated": {
     "avatar_url": "https://avatars.githubusercontent.com/u/56880679?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T20:09:53Z",
+    "pushed_at": "2026-12-01T02:10:12Z",
     "stars": 11111
   },
   "solidjs/solid": {
@@ -2664,14 +2664,14 @@
     "language": null,
     "language_color": null,
     "pushed_at": "2026-11-26T22:27:20Z",
-    "stars": 35033
+    "stars": 35034
   },
   "spring-projects/spring-boot": {
     "avatar_url": "https://avatars.githubusercontent.com/u/317776?v=4",
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T13:20:09Z",
-    "stars": 81925
+    "stars": 81926
   },
   "sqlc-dev/sqlc": {
     "avatar_url": "https://avatars.githubusercontent.com/u/136738596?v=4",
@@ -2685,7 +2685,7 @@
     "language": "Kotlin",
     "language_color": "#A97BFF",
     "pushed_at": "2026-11-26T10:07:45Z",
-    "stars": 30015
+    "stars": 30016
   },
   "square/moshi": {
     "avatar_url": "https://avatars.githubusercontent.com/u/82592?v=4",
@@ -2713,7 +2713,7 @@
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T23:34:04Z",
-    "stars": 91800
+    "stars": 91804
   },
   "stretchr/testify": {
     "avatar_url": "https://avatars.githubusercontent.com/u/1841476?v=4",
@@ -2726,15 +2726,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/54469796?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:09:23Z",
-    "stars": 115682
+    "pushed_at": "2026-12-01T01:59:17Z",
+    "stars": 115683
   },
   "sveltejs/svelte": {
     "avatar_url": "https://avatars.githubusercontent.com/u/23617963?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
-    "pushed_at": "2026-11-30T21:20:08Z",
-    "stars": 90046
+    "pushed_at": "2026-12-01T01:56:58Z",
+    "stars": 90049
   },
   "swagger-api/swagger-ui": {
     "avatar_url": "https://avatars.githubusercontent.com/u/7658037?v=4",
@@ -2747,7 +2747,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/42816656?v=4",
     "language": "Swift",
     "language_color": "#F05138",
-    "pushed_at": "2026-12-01T01:15:07Z",
+    "pushed_at": "2026-12-01T02:15:34Z",
     "stars": 70642
   },
   "sxyazi/yazi": {
@@ -2755,7 +2755,7 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T14:13:04Z",
-    "stars": 43761
+    "stars": 43762
   },
   "symfony/symfony": {
     "avatar_url": "https://avatars.githubusercontent.com/u/143937?v=4",
@@ -2768,8 +2768,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/7628018?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-11-30T03:48:00Z",
-    "stars": 91078
+    "pushed_at": "2026-12-01T01:17:53Z",
+    "stars": 91080
   },
   "tabler/tabler-icons": {
     "avatar_url": "https://avatars.githubusercontent.com/u/35471246?v=4",
@@ -2782,15 +2782,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/48932923?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-11-30T23:59:02Z",
-    "stars": 39938
+    "pushed_at": "2026-12-01T02:15:06Z",
+    "stars": 39939
   },
   "tailwindlabs/tailwindcss": {
     "avatar_url": "https://avatars.githubusercontent.com/u/67109815?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-27T11:22:26Z",
-    "stars": 99003
+    "stars": 99006
   },
   "tanstack/query": {
     "avatar_url": "https://avatars.githubusercontent.com/u/72518640?v=4",
@@ -2811,21 +2811,21 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-11-30T13:49:12Z",
-    "stars": 113336
+    "stars": 113339
   },
   "temporalio/temporal": {
     "avatar_url": "https://avatars.githubusercontent.com/u/56493103?v=4",
     "language": "Go",
     "language_color": "#00ADD8",
-    "pushed_at": "2026-12-01T00:58:00Z",
-    "stars": 24795
+    "pushed_at": "2026-12-01T02:06:47Z",
+    "stars": 24796
   },
   "tensorflow/tensorflow": {
     "avatar_url": "https://avatars.githubusercontent.com/u/15658638?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
-    "pushed_at": "2026-12-01T01:08:37Z",
-    "stars": 201887
+    "pushed_at": "2026-12-01T02:11:07Z",
+    "stars": 201888
   },
   "testcontainers/testcontainers-java": {
     "avatar_url": "https://avatars.githubusercontent.com/u/13393021?v=4",
@@ -2881,13 +2881,13 @@
     "language": "Go",
     "language_color": "#00ADD8",
     "pushed_at": "2026-11-30T22:07:29Z",
-    "stars": 29818
+    "stars": 29820
   },
   "tryghost/ghost": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2178663?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T00:56:12Z",
+    "pushed_at": "2026-12-01T02:11:14Z",
     "stars": 55964
   },
   "tsenart/vegeta": {
@@ -2923,20 +2923,20 @@
     "language": "C++",
     "language_color": "#f34b7d",
     "pushed_at": "2026-11-27T12:06:31Z",
-    "stars": 27192
+    "stars": 27193
   },
   "ueberdosis/tiptap": {
     "avatar_url": "https://avatars.githubusercontent.com/u/16939337?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T20:58:20Z",
-    "stars": 39179
+    "stars": 39178
   },
   "ultralytics/ultralytics": {
     "avatar_url": "https://avatars.githubusercontent.com/u/26833451?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T01:15:23Z",
+    "pushed_at": "2026-12-01T01:16:28Z",
     "stars": 63886
   },
   "umami-software/umami": {
@@ -2964,22 +2964,22 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/150920049?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-11-30T23:10:19Z",
-    "stars": 80560
+    "pushed_at": "2026-12-01T01:46:53Z",
+    "stars": 80563
   },
   "usebruno/bruno": {
     "avatar_url": "https://avatars.githubusercontent.com/u/114530840?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
     "pushed_at": "2026-11-30T19:45:21Z",
-    "stars": 48668
+    "stars": 48669
   },
   "usememos/memos": {
     "avatar_url": "https://avatars.githubusercontent.com/u/95764151?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T12:35:51Z",
-    "stars": 64812
+    "pushed_at": "2026-12-01T01:26:57Z",
+    "stars": 64814
   },
   "valkey-io/valkey": {
     "avatar_url": "https://avatars.githubusercontent.com/u/164458127?v=4",
@@ -3013,7 +3013,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/14985020?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
-    "pushed_at": "2026-12-01T01:14:24Z",
+    "pushed_at": "2026-12-01T01:42:44Z",
     "stars": 143863
   },
   "vercel/swr": {
@@ -3028,14 +3028,14 @@
     "language": "Rust",
     "language_color": "#dea584",
     "pushed_at": "2026-12-01T01:02:18Z",
-    "stars": 31407
+    "stars": 31408
   },
   "vitejs/vite": {
     "avatar_url": "https://avatars.githubusercontent.com/u/65625612?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
     "pushed_at": "2026-11-30T20:15:42Z",
-    "stars": 84234
+    "stars": 84236
   },
   "vitessio/vitess": {
     "avatar_url": "https://avatars.githubusercontent.com/u/33043890?v=4",
@@ -3055,15 +3055,15 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/136984999?v=4",
     "language": "Python",
     "language_color": "#3572A5",
-    "pushed_at": "2026-12-01T00:17:05Z",
-    "stars": 97921
+    "pushed_at": "2026-12-01T02:03:48Z",
+    "stars": 97923
   },
   "vsouza/awesome-ios": {
     "avatar_url": "https://avatars.githubusercontent.com/u/484656?u=9f71c7757f341dd0ba129f2d159857578b0aac52&v=4",
     "language": "Swift",
     "language_color": "#F05138",
     "pushed_at": "2026-08-27T19:34:29Z",
-    "stars": 54161
+    "stars": 54162
   },
   "vuejs/awesome-vue": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6128107?v=4",
@@ -3076,8 +3076,8 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/6128107?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-12-01T01:15:21Z",
-    "stars": 55190
+    "pushed_at": "2026-12-01T02:12:39Z",
+    "stars": 55189
   },
   "vueuse/vueuse": {
     "avatar_url": "https://avatars.githubusercontent.com/u/77578415?v=4",
@@ -3090,21 +3090,21 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/13752566?v=4",
     "language": "C++",
     "language_color": "#f34b7d",
-    "pushed_at": "2026-12-01T00:27:42Z",
-    "stars": 18003
+    "pushed_at": "2026-12-01T02:09:46Z",
+    "stars": 18004
   },
   "webdriverio/webdriverio": {
     "avatar_url": "https://avatars.githubusercontent.com/u/6512473?v=4",
     "language": "TypeScript",
     "language_color": "#3178c6",
-    "pushed_at": "2026-11-30T16:16:26Z",
+    "pushed_at": "2026-12-01T01:52:47Z",
     "stars": 9887
   },
   "webpack/webpack": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2105791?v=4",
     "language": "JavaScript",
     "language_color": "#f1e05a",
-    "pushed_at": "2026-12-01T01:13:10Z",
+    "pushed_at": "2026-12-01T02:04:47Z",
     "stars": 66022
   },
   "webpro/awesome-dotfiles": {
@@ -3119,7 +3119,7 @@
     "language": "Java",
     "language_color": "#b07219",
     "pushed_at": "2026-11-30T11:37:57Z",
-    "stars": 7444
+    "stars": 7445
   },
   "wix/detox": {
     "avatar_url": "https://avatars.githubusercontent.com/u/686511?v=4",

@@ -32,7 +32,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 260,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "adguardteam/adguardhome": {
     "delta_7d": 0,
@@ -193,7 +193,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 360,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "apache/echarts": {
     "delta_7d": 0,
@@ -228,7 +228,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 231,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "apache/spark": {
     "delta_7d": 0,
@@ -249,7 +249,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 86,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "appium/appium": {
     "delta_7d": 0,
@@ -270,7 +270,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 224,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "ashishb/android-security-awesome": {
     "delta_7d": 0,
@@ -312,7 +312,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 35,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "awesomedata/awesome-public-datasets": {
     "delta_7d": 0,
@@ -389,7 +389,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 87,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "calcom/cal.diy": {
     "delta_7d": 0,
@@ -620,7 +620,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 146,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "d3/d3": {
     "delta_7d": 0,
@@ -830,7 +830,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 259,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "eslint/eslint": {
     "delta_7d": 0,
@@ -1054,7 +1054,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 251,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "glanceapp/glance": {
     "delta_7d": 0,
@@ -1103,7 +1103,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 333,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "google-gemini/gemini-cli": {
     "delta_7d": 0,
@@ -1194,7 +1194,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 254,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "heynickc/awesome-ddd": {
     "delta_7d": 0,
@@ -1327,7 +1327,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 214,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "jaywcjlove/awesome-mac": {
     "delta_7d": 0,
@@ -1474,7 +1474,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 223,
-    "rank_delta_7d": -3
+    "rank_delta_7d": -2
   },
   "koalaman/shellcheck": {
     "delta_7d": 0,
@@ -1593,7 +1593,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 144,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "lysine-dev/okhttp": {
     "delta_7d": 0,
@@ -1712,7 +1712,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 36,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "mikefarah/yq": {
     "delta_7d": 0,
@@ -1796,7 +1796,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 219,
-    "rank_delta_7d": 4
+    "rank_delta_7d": 3
   },
   "mrdoob/three.js": {
     "delta_7d": 0,
@@ -2307,7 +2307,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 232,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "python/cpython": {
     "delta_7d": 0,
@@ -2328,7 +2328,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 222,
-    "rank_delta_7d": -1
+    "rank_delta_7d": -2
   },
   "questdb/questdb": {
     "delta_7d": 0,
@@ -2342,7 +2342,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 331,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "rails/rails": {
     "delta_7d": 0,
@@ -2440,7 +2440,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 120,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "remix-run/react-router": {
     "delta_7d": 0,
@@ -2615,7 +2615,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 119,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "sharkdp/fd": {
     "delta_7d": 0,
@@ -2930,7 +2930,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 215,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "typesense/typesense": {
     "delta_7d": 0,
@@ -3168,7 +3168,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 359,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "zellij-org/zellij": {
     "delta_7d": 0,

@@ -35,6 +35,7 @@ HIDE_AT = 3
 # Established: old enough and active enough that a fresh sock puppet can't count toward a hide.
 ESTABLISHED_AGE = timedelta(days=365)
 ESTABLISHED_REPOS = 3
+ESTABLISHED_REPO_AGE = timedelta(days=90)
 ESTABLISHED_CONTRIBUTIONS = 50
 # rot.yml names a one-repo run "Health check: owner/name".
 ONE_REPO = "Health check: "
@@ -86,10 +87,13 @@ def _established(login: str, gh, now: datetime) -> bool:
     data = gh.graphql(ACTIVITY_QUERY, {"login": login, "from": since})
     if data["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"] >= ESTABLISHED_CONTRIBUTIONS:
         return True
-    # Forks cost one click each, so only repos the account made itself count.
+    # Forks and empty repos cost one click each, and fresh ones can be made on the day:
+    # only non-empty repos the account made itself, ESTABLISHED_REPO_AGE ago or more, count.
     owned = 0
     for r in gh.paginate(f"/users/{login}/repos?type=owner&per_page=100"):
-        owned += r.get("fork") is False
+        made = r.get("created_at")
+        owned += (r.get("fork") is False and (r.get("size") or 0) > 0 and made is not None
+                  and now - datetime.fromisoformat(made.replace("Z", "+00:00")) >= ESTABLISHED_REPO_AGE)
         if owned >= ESTABLISHED_REPOS:
             return True
     return False

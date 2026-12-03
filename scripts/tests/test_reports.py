@@ -68,6 +68,9 @@ def rot_runs(*runs_):
         {"created_at": iso(NOW - a), "display_title": t, "status": "completed"} for a, t in runs_]}}
 
 
+REAL = {"fork": False, "size": 40, "created_at": iso(NOW - timedelta(days=200))}
+
+
 def search_key(login):
     return (f"GET /search/issues?q=repo:devstreamhq/devstream+label:report+author:{login}"
             "+created:>=2026-11-04T12:00:00Z&per_page=100")
@@ -80,7 +83,7 @@ def gh(counts=None, extra=None, edited=(), current=7):
         routes[f"GET /users/{login}"] = {"created_at": iso(NOW - timedelta(days=age)),
                                          "public_repos": repos + forks, "type": "User"}
         routes[f"GET /users/{login}/repos?type=owner&per_page=100"] = (
-            [{"fork": False}] * repos + [{"fork": True}] * forks)
+            [REAL] * repos + [{**REAL, "fork": True}] * forks)
         items = [{"number": current}] + [{"number": 100 + k} for k in range((counts or {}).get(login, 0))]
         routes[search_key(login)] = {"total_count": len(items), "items": items}
 
@@ -228,6 +231,18 @@ class ThresholdTest(unittest.TestCase):
     def test_forks_do_not_make_a_reporter_established(self):
         self.assertNotIn("hide", kinds(run(open_reports=[report(8, "dave"), report(9, "hank")])))
         self.assertNotIn("hide", kinds(run(report(login="hank", reason="Malicious (malware, phishing, stolen code)"))))
+
+    def test_empty_or_fresh_repos_do_not_make_a_reporter_established(self):
+        from scripts.reports import _established
+        old = iso(NOW - timedelta(days=400))
+        for repos in ([{**REAL, "size": 0}] * 3, [{**REAL, "created_at": iso(NOW - timedelta(days=2))}] * 3):
+            g = FakeGitHub({"GET /users/x": {"created_at": old},
+                            "GET /users/x/repos?type=owner&per_page=100": repos,
+                            "GRAPHQL UserActivity": {"user": {"contributionsCollection": {
+                                "contributionCalendar": {"totalContributions": 0}}}}})
+            self.assertFalse(_established("x", g, NOW), repos[0])
+        g.routes["GET /users/x/repos?type=owner&per_page=100"] = [REAL] * 3
+        self.assertTrue(_established("x", g, NOW))
 
     def test_untrusted_and_bot_reports_do_not_count(self):
         others = [report(8, "dave"), report(9, "newbie"), report(10, BOT, "Bot")]

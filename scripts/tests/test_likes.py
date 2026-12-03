@@ -233,7 +233,8 @@ class Counting(unittest.TestCase):
         w.gh.routes["GET /users/bob"] = boom
         with self.assertRaises(GitHubError):
             w.run()
-        self.assertEqual(w.puts(), [])
+        # Only the trust checks already paid for are kept; no count is published.
+        self.assertEqual([p[1].rsplit("/", 1)[1] for p in w.puts()], ["trust-cache.json"])
         self.assertEqual(w.issues_opened(), [])
 
     def test_deleted_discussion_carries_previous_count(self):
@@ -924,7 +925,11 @@ class Writes(unittest.TestCase):
         w.run()
         cache = w.written("trust-cache.json")
         self.assertIs(cache["x"]["trusted"], True)
-        self.assertIs(cache["y"]["trusted"], False)
+        # Too new by the reaction's own createdAt: rejected without a REST call, so nothing to cache.
+        self.assertNotIn("y", cache)
+        got = [c[:2] for c in w.gh.calls]
+        self.assertIn(("GET", "/users/x"), got)
+        self.assertNotIn(("GET", "/users/y"), got)
 
     def test_missing_stats_branch(self):
         w = World([entry("o/a")], {"o/a": [node("x")]})

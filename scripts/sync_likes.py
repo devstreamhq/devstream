@@ -23,7 +23,7 @@ from scripts.devstream.likes import (
     rank_entries,
 )
 from scripts.devstream.stats import API, delete_file, ensure_branch, list_dir, read_json, update_json
-from scripts.devstream.trust import TrustCache, blocked_logins
+from scripts.devstream.trust import MIN_AGE, TrustCache, blocked_logins
 
 # Flagged entries stay listed and ranked; only Trending hides them.
 RANKED = {"live", "warned", "flagged"}
@@ -309,30 +309,48 @@ def run(gh, entries, now: datetime, excluded: set[str]) -> None:
             seen[login] = cache.trusted(login, gh, now, excluded)
         return seen[login]
 
+    def save_cache():
+        # Past the TTL a record is never read again, and unpruned the file passes 1 MB.
+        fresh = {k: v for k, v in cache.entries.items() if cache.get(k, now) is not None}
+        update_json(gh, "trust-cache.json", lambda _: fresh, "chore(stats): update trust cache", compact=True)
+
     likes, bursts, candidates = {}, set(), []
-    for k in keys:
-        repo = ranked[k]["repo"]
-        nodes = reactors.get(mapping.get(k), [])
-        if nodes is None:
-            # A missing thread must not wipe the count; rot or a re-map sorts it out.
-            likes[k] = ((prev_likes or {}).get(k) or {}).get("likes", 0)
-            logging.warning("Discussion %s for %s not found; keeping %d Likes", mapping[k], repo, likes[k])
-            continue
-        users = {n["user"]["login"].lower(): n for n in nodes if n.get("user")}
-        likes[k] = count_likes([n["user"]["login"] for n in users.values()], trusted)
-        # Only Likes that count can flag: throwaway accounts can't move the ranking, so they can't flag it.
-        counted = [n for n in users.values() if trusted(n["user"]["login"])]
-        ages = {n["user"]["login"]: (now - _parse(n["user"]["createdAt"])).days
-                for n in counted if n["user"].get("createdAt")}
-        dated = [(n["user"]["login"], _parse(n["createdAt"])) for n in counted]
-        today = [r for r in dated if now - r[1] <= DAY]
-        week = [r for r in dated if now - r[1] <= WEEK]
-        if detect_burst(today, ages):
-            bursts.add(k)
-            if _due(flags, k, "burst", now):
-                candidates.append(("burst", k, repo, _body("burst", repo)))
-        elif detect_drip(week, ages) and _due(flags, k, "drip", now):
-            candidates.append(("drip", k, repo, _body("drip", repo)))
+    try:
+        for k in keys:
+            repo = ranked[k]["repo"]
+            nodes = reactors.get(mapping.get(k), [])
+            if nodes is None:
+                # A missing thread must not wipe the count; rot or a re-map sorts it out.
+                likes[k] = ((prev_likes or {}).get(k) or {}).get("likes", 0)
+                logging.warning("Discussion %s for %s not found; keeping %d Likes", mapping[k], repo, likes[k])
+                continue
+            users = {n["user"]["login"].lower(): n for n in nodes if n.get("user")}
+            for n in users.values():
+                # The reaction already carries the account's age: a throwaway costs no REST call.
+                c = n["user"].get("createdAt")
+                if c and now - _parse(c) < MIN_AGE:
+                    seen.setdefault(n["user"]["login"], False)
+            likes[k] = count_likes([n["user"]["login"] for n in users.values()], trusted)
+            # Only Likes that count can flag: throwaway accounts can't move the ranking, so they can't flag it.
+            counted = [n for n in users.values() if trusted(n["user"]["login"])]
+            ages = {n["user"]["login"]: (now - _parse(n["user"]["createdAt"])).days
+                    for n in counted if n["user"].get("createdAt")}
+            dated = [(n["user"]["login"], _parse(n["createdAt"])) for n in counted]
+            today = [r for r in dated if now - r[1] <= DAY]
+            week = [r for r in dated if now - r[1] <= WEEK]
+            if detect_burst(today, ages):
+                bursts.add(k)
+                if _due(flags, k, "burst", now):
+                    candidates.append(("burst", k, repo, _body("burst", repo)))
+            elif detect_drip(week, ages) and _due(flags, k, "drip", now):
+                candidates.append(("drip", k, repo, _body("drip", repo)))
+    except BaseException:
+        # A rate-limited run still keeps the checks it paid for, so the next run gets further.
+        try:
+            save_cache()
+        except Exception:
+            logging.exception("could not write trust-cache.json")
+        raise
     candidates.sort(key=lambda c: c[0] != "burst")
 
     ranks = rank_entries(likes, {k: m["stars"] for k, m in meta.items()})
@@ -373,9 +391,7 @@ def run(gh, entries, now: datetime, excluded: set[str]) -> None:
     update_json(gh, "meta.json", lambda cur: meta if cur == (prev_meta or {}) else cur, "chore(stats): update repo meta")
     update_json(gh, "likes.json", lambda cur: out if cur == (prev_likes or {}) else cur, "chore(stats): update likes")
     update_json(gh, snap_path, lambda cur: cur or snap, f"chore(stats): snapshot likes for {now:%Y-%m-%d}")
-    # Past the TTL a record is never read again, and unpruned the file passes 1 MB.
-    fresh = {k: v for k, v in cache.entries.items() if cache.get(k, now) is not None}
-    update_json(gh, "trust-cache.json", lambda _: fresh, "chore(stats): update trust cache", compact=True)
+    save_cache()
     _prune_snapshots(gh, snap_path.removeprefix("snapshots/"))
 
 def main():

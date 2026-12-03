@@ -358,7 +358,10 @@ def run(gh, entries, now: datetime, excluded: set[str]) -> None:
     out = {}
     for k in keys:
         o = (old or {}).get(k)
-        base = (o["likes"] if o else 0) if old is not None else likes[k]
+        # Absent but older than the window means it was archived or hidden then, not new: its Likes aren't this week's.
+        sub = ranked[k].get("submitted_at")
+        returned = not o and sub is not None and _parse(sub) < now - WEEK
+        base = likes[k] if old is None or returned else (o["likes"] if o else 0)
         out[k] = {
             "likes": likes[k],
             "delta_7d": likes[k] - base,

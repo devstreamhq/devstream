@@ -280,6 +280,14 @@ class SweepTest(unittest.TestCase):
         sweep(g, NOW)
         self.assertEqual(rot_dispatched(g), [{"ref": "main"}])
 
+    def test_full_run_found_past_a_page_of_one_repo_checks(self):
+        # A day of "dead" reports fills the first page with one-repo checks.
+        busy = mixed(*[(timedelta(minutes=10 * k), "Health check: alice/tool") for k in range(100)])
+        older = runs(timedelta(days=3))
+        g = gh(routes={ROT_OK: busy, ROT_OK + "&page=2": older, ROT_LATEST: busy, ROT_LATEST + "&page=2": older})
+        sweep(g, NOW)
+        self.assertEqual(rot_dispatched(g), [])
+
     def test_no_rot_dispatch_while_list_writes_waits(self):
         for key in (QUEUED, PENDING, ROT_QUEUED, ROT_PENDING, MERGE_QUEUED, MERGE_PENDING):
             g = gh(routes={key: {"total_count": 1}, ROT_OK: runs(), ROT_LATEST: runs()})

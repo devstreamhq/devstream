@@ -1,5 +1,6 @@
 import json
 import re
+import urllib.parse
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -103,7 +104,9 @@ def _readme(gh, r) -> tuple[str, int] | None:
 
 def _fork_diverged(repo, gh) -> bool:
     parent = repo["parent"]
-    spec = f"{parent['default_branch']}...{repo['owner']['login']}:{repo['default_branch']}"
+    # Branch names may hold # or %, which would cut the URL short and read as no divergence.
+    base, head = (urllib.parse.quote(b, safe="/") for b in (parent["default_branch"], repo["default_branch"]))
+    spec = f"{base}...{repo['owner']['login']}:{head}"
     cmp_ = gh.get(f"/repos/{parent['full_name']}/compare/{spec}")
     return cmp_ is not None and cmp_.get("ahead_by", 0) > 0
 

@@ -24,7 +24,7 @@ from scripts.devstream.entries import DEFAULT_PATH, find, load, normalize_repo, 
 from scripts.devstream.gh import GitHub
 from scripts.devstream.issue_form import FormError, _repo, parse_report
 from scripts.devstream.stats import read_json
-from scripts.devstream.trust import ACTIVITY_QUERY, LOGIN_RE, blocked_logins, check_user
+from scripts.devstream.trust import ACTIVITY_QUERY, LOGIN_RE, blocked_logins, check_user, recent_issues
 from scripts.validate_data import validate
 
 REPO = "devstreamhq/devstream"
@@ -35,6 +35,7 @@ HIDE_AT = 3
 # Established: old enough and active enough that a fresh sock puppet can't count toward a hide.
 ESTABLISHED_AGE = timedelta(days=365)
 ESTABLISHED_REPOS = 3
+ESTABLISHED_REPO_AGE = timedelta(days=90)
 ESTABLISHED_CONTRIBUTIONS = 50
 # rot.yml names a one-repo run "Health check: owner/name".
 ONE_REPO = "Health check: "
@@ -86,21 +87,20 @@ def _established(login: str, gh, now: datetime) -> bool:
     data = gh.graphql(ACTIVITY_QUERY, {"login": login, "from": since})
     if data["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"] >= ESTABLISHED_CONTRIBUTIONS:
         return True
-    # Forks cost one click each, so only repos the account made itself count.
+    # Forks and empty repos cost one click each, and fresh ones can be made on the day:
+    # only non-empty repos the account made itself, ESTABLISHED_REPO_AGE ago or more, count.
     owned = 0
     for r in gh.paginate(f"/users/{login}/repos?type=owner&per_page=100"):
-        owned += r.get("fork") is False
+        made = r.get("created_at")
+        owned += (r.get("fork") is False and (r.get("size") or 0) > 0 and made is not None
+                  and now - datetime.fromisoformat(made.replace("Z", "+00:00")) >= ESTABLISHED_REPO_AGE)
         if owned >= ESTABLISHED_REPOS:
             return True
     return False
 
 
 def _other_recent_reports(login: str, number: int, gh, now: datetime) -> int:
-    """Excludes the current issue, so search lag can't let an extra one through."""
-    since = (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    q = f"repo:{REPO}+label:report+author:{login}+created:>={since}"
-    # shortcut: one page of 100 is plenty to see 5.
-    return sum(1 for i in gh.get(f"/search/issues?q={q}&per_page=100")["items"] if i["number"] != number)
+    return recent_issues(gh, REPO, login, "report", now - timedelta(hours=24), number)
 
 
 def _recent_checks(gh, now: datetime) -> list[tuple[datetime, str]]:
@@ -186,7 +186,7 @@ def handle_report(issue: dict, gh, entries: list, open_reports: list[dict],
     # The login goes into a search query, so it has to be a plain GitHub login first.
     if not LOGIN_RE.match(login):
         return _reply(UNTRUSTED, "needs-review")
-    # Before the trust lookups, so a flood costs one search per report.
+    # Before the trust lookups, so a flood costs one list call per report.
     if _other_recent_reports(login, issue["number"], gh, now) >= DAILY_LIMIT:
         return _close(RATE_LIMIT)
     excluded = set(excluded) | blocked_logins(gh)

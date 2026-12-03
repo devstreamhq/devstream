@@ -26,7 +26,7 @@ from scripts.devstream.gh import GitHub, GitHubError, RateLimited
 from scripts.devstream.issue_form import FormError, parse_submission
 from scripts.devstream.license_detect import extra_licenses_for
 from scripts.devstream.quality import check_repo
-from scripts.devstream.trust import blocked_logins, check_user
+from scripts.devstream.trust import blocked_logins, check_user, recent_issues
 from scripts.validate_data import validate
 
 REPO = "devstreamhq/devstream"
@@ -59,11 +59,7 @@ def _dup_reason(e: Entry) -> str:
 
 
 def _other_recent_submissions(login: str, number: int, gh, now: datetime) -> int:
-    """Excludes the current issue, so search lag can't let an extra one through."""
-    since = (now - timedelta(days=7)).strftime("%Y-%m-%d")
-    q = f"repo:{REPO}+label:submission+author:{login}+created:>={since}"
-    # shortcut: one page of 100 is plenty to see 3.
-    return sum(1 for i in gh.get(f"/search/issues?q={q}&per_page=100")["items"] if i["number"] != number)
+    return recent_issues(gh, REPO, login, "submission", now - timedelta(days=7), number)
 
 
 def decide(issue: dict, gh, now: datetime, entries: list[Entry], excluded: set[str]) -> Decision:
@@ -79,7 +75,6 @@ def decide(issue: dict, gh, now: datetime, entries: list[Entry], excluded: set[s
         return Decision(False, [reason])
 
     reasons = []
-    # check_user has already rejected logins outside [A-Za-z0-9-], so the query is safe.
     if _other_recent_submissions(login, issue["number"], gh, now) >= WEEKLY_LIMIT:
         reasons.append(RATE_LIMIT)
 
@@ -103,7 +98,9 @@ def _check(link: str, text: str, gh, now: datetime, entries: list[Entry],
     if not result.exists:
         reasons.append(NOT_FOUND)
     else:
-        dup = find(entries, result.canonical)
+        # By ID too: a listed repo renamed since the last health check is still listed under its old name.
+        dup = find(entries, result.canonical) or next(
+            (e for e in entries if result.repo_id is not None and e.get("repo_id") == result.repo_id), None)
         if dup:
             return [_dup_reason(dup)], result.canonical, None, None
         reasons += result.failures

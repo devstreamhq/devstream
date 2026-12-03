@@ -233,8 +233,20 @@ class Counting(unittest.TestCase):
         w.gh.routes["GET /users/bob"] = boom
         with self.assertRaises(GitHubError):
             w.run()
-        self.assertEqual(w.puts(), [])
+        # Only the trust checks already paid for are kept; no count is published.
+        self.assertEqual([p[1].rsplit("/", 1)[1] for p in w.puts()], ["trust-cache.json"])
         self.assertEqual(w.issues_opened(), [])
+
+    def test_returning_entry_is_not_trending(self):
+        # Archived or hidden a week ago, back now: absent from the snapshot but not new.
+        back = {**entry("o/a"), "submitted_at": "2026-10-01T00:00:00Z"}
+        new = {**entry("o/b"), "submitted_at": "2026-11-04T00:00:00Z"}
+        w = World([back, new], {"o/a": [node("x"), node("y")], "o/b": [node("z")]},
+                  stats={"snapshots/2026-10-29.json": {}})
+        w.run()
+        out = w.written("likes.json")
+        self.assertEqual(out["o/a"]["delta_7d"], 0)
+        self.assertEqual(out["o/b"]["delta_7d"], 1)
 
     def test_deleted_discussion_carries_previous_count(self):
         prev = {"o/b": {"likes": 7, "delta_7d": 0, "rank": 1, "rank_delta_7d": 0, "flagged": False}}
@@ -924,7 +936,11 @@ class Writes(unittest.TestCase):
         w.run()
         cache = w.written("trust-cache.json")
         self.assertIs(cache["x"]["trusted"], True)
-        self.assertIs(cache["y"]["trusted"], False)
+        # Too new by the reaction's own createdAt: rejected without a REST call, so nothing to cache.
+        self.assertNotIn("y", cache)
+        got = [c[:2] for c in w.gh.calls]
+        self.assertIn(("GET", "/users/x"), got)
+        self.assertNotIn(("GET", "/users/y"), got)
 
     def test_missing_stats_branch(self):
         w = World([entry("o/a")], {"o/a": [node("x")]})

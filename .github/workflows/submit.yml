@@ -13,11 +13,6 @@ on:
 
 permissions: {}
 
-# Shared with rot.yml: one run at a time edits entries.json, and each PR merges before the next starts.
-concurrency:
-  group: list-writes
-  cancel-in-progress: false
-
 jobs:
   decide:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'submission')
@@ -85,6 +80,12 @@ jobs:
   apply:
     needs: decide
     if: needs.decide.outputs.ok == 'true'
+    # Shared with rot.yml: one run at a time edits entries.json, and each PR merges before the next starts.
+    # Job-level, so a bug report or Like issue opened meanwhile can't take the one pending slot.
+    # apply re-checks duplicates against fresh main, so decide needs no lock.
+    concurrency:
+      group: list-writes
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -232,8 +233,10 @@ jobs:
         run: |
           python -m scripts.submit comment --result "$RESULT" --kind rejected > "$RUNNER_TEMP/comment.md"
           gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/comment.md"
-          gh issue edit "$ISSUE" --add-label rejected
-          gh issue close "$ISSUE" --reason "not planned"
+          # Retried: a failure here leaves the issue unlabelled, and the sweeper would post the comment again.
+          retry() { for i in 1 2 3; do "$@" && return; [ "$i" = 3 ] || sleep $((i * 10)); done; return 1; }
+          retry gh issue edit "$ISSUE" --add-label rejected
+          retry gh issue close "$ISSUE" --reason "not planned"
       # A cancel or job timeout releases the lock, so the armed PR must not merge behind the next writer.
       # Timeouts reach this step too: the runner re-evaluates later steps' if: on any job cancellation.
       - if: cancelled() && steps.pr.outputs.url != ''
@@ -288,5 +291,7 @@ jobs:
           issue=$(python -c 'import json, os; i = json.load(open(os.environ["RESULT"]))["issue"]; assert type(i) is int; print(i)')
           python -m scripts.submit comment --result "$RESULT" --kind rejected > "$RUNNER_TEMP/comment.md"
           gh issue comment "$issue" --body-file "$RUNNER_TEMP/comment.md"
-          gh issue edit "$issue" --add-label rejected
-          gh issue close "$issue" --reason "not planned"
+          # Retried: a failure here leaves the issue unlabelled, and the sweeper would post the comment again.
+          retry() { for i in 1 2 3; do "$@" && return; [ "$i" = 3 ] || sleep $((i * 10)); done; return 1; }
+          retry gh issue edit "$issue" --add-label rejected
+          retry gh issue close "$issue" --reason "not planned"

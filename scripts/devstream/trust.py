@@ -2,6 +2,7 @@ import json
 import os
 import re
 import tempfile
+import urllib.parse
 from datetime import datetime, timedelta
 
 
@@ -60,6 +61,18 @@ def _check(login, gh, now, excluded):
         if total < 1:
             return NO_ACTIVITY, created
     return None, created
+
+
+def recent_issues(gh, repo: str, login: str, label: str, since: datetime, exclude: int) -> int:
+    """Issues login opened in repo with label since `since`, other than issue `exclude`.
+
+    The REST list, not search: the search index can lag a burst of issues opened together.
+    """
+    # since= filters on updated_at, a superset of what was opened since then.
+    q = urllib.parse.urlencode({"creator": login, "labels": label, "state": "all", "since": _iso(since),
+                                "per_page": 100})
+    return sum(1 for i in gh.paginate(f"/repos/{repo}/issues?{q}")
+               if i["number"] != exclude and "pull_request" not in i and _parse(i["created_at"]) >= since)
 
 
 def check_user(login: str, gh, now: datetime, excluded: set[str]) -> str | None:

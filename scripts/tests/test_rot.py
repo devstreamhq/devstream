@@ -18,7 +18,7 @@ from scripts.devstream.quality import (
     Undecided,
     check_repo,
 )
-from scripts.rot import Action, finish, open_reviews, plan_rot, pr_body, prepare, select
+from scripts.rot import REMOVED_PREFIX, Action, finish, open_reviews, plan_rot, pr_body, prepare, select
 from scripts.tests.fake_gh import FakeGitHub, Redirect
 
 NOW = datetime(2026, 11, 5, 6, 0, tzinfo=timezone.utc)
@@ -192,6 +192,21 @@ class PlanTest(unittest.TestCase):
         new, actions, _ = plan_rot([e, hidden], {"alice/tool": ok("bob/kept")}, NOW, {})
         self.assertEqual((new, actions), ([e, hidden], []))
 
+    def test_flagged_entry_is_removed_when_gone_but_never_warned(self):
+        e = entry(status="flagged")
+        state = {"alice/tool": {"first_seen": iso(NOW), "reason": "x", "notified": True}}
+        new, actions, _ = plan_rot([e], {"alice/tool": gone()}, NOW + timedelta(days=7), state)
+        self.assertEqual((new, kinds(actions)), ([], [("remove", "alice/tool")]))
+        # A warning would overwrite the moderator's flag; it stays flagged for them to decide.
+        for r in (warn(), ok()):
+            self.assertEqual(plan_rot([e], {"alice/tool": r}, NOW, {})[:2], ([e], []), r.rot)
+
+    def test_rename_onto_flagged_entry_changes_nothing(self):
+        flagged = entry("bob/kept", status="flagged", issue=2)
+        e = entry()
+        new, actions, _ = plan_rot([e, flagged], {"alice/tool": ok("bob/kept"), "bob/kept": ok("bob/kept")}, NOW, {})
+        self.assertEqual((new, actions), ([e, flagged], []))
+
     def test_case_only_rename_keeps_stats_key(self):
         new, actions, _ = plan_rot([entry()], {"alice/tool": ok("Alice/Tool")}, NOW, {})
         self.assertEqual(new[0]["repo"], "Alice/Tool")
@@ -313,9 +328,10 @@ class PrepareTest(unittest.TestCase):
         self.assertEqual(g.slept, [0])
         self.assertEqual(kinds([Action(**a) for a in plan["actions"]]), [("warn", "alice/tool"), ("warn", "bob/other")])
 
-    def test_rate_limit_over_an_hour_away_aborts_without_waiting(self):
+    def test_rate_limit_past_the_token_life_aborts_without_waiting(self):
+        # 58 minutes away: the App token would expire during the wait, so the retry could only 401.
         def check(full, gh, now, mode, **kw):
-            raise RateLimited(int(time.time()) + 2 * 3600)
+            raise RateLimited(int(time.time()) + 58 * 60)
 
         g = FakeGitHub(routes())
         with self.assertRaises(RateLimited):
@@ -822,6 +838,16 @@ class FinishTest(unittest.TestCase):
             finish(g, self.plan([Action("drop", "bob/kept", "Merged", "bob/kept")]), now=NOW)
         self.assertEqual(titles, {6: "bob/kept"})
         self.assertEqual([c["body"] for c in self.gql(g, "CommentOnEntry")], ["Merged"])
+
+    def test_removed_entry_gives_up_its_thread(self):
+        # Whoever later lists a repo at this name starts a new thread, not with these Likes.
+        titles = {5: "acme/tool", 6: "bob/other"}
+        r, state = store({"discussions.json": {"acme/tool": 5, "bob/other": 6},
+                          "likes.json": {"acme/tool": {"likes": 500}}}, threads(titles))
+        finish(FakeGitHub(r), self.plan([Action("remove", "acme/tool", "Gone", "acme/tool")]), now=NOW)
+        self.assertEqual(state["discussions.json"], {"bob/other": 6})
+        self.assertEqual(state["likes.json"], {})
+        self.assertEqual(titles, {5: f"{REMOVED_PREFIX}acme/tool", 6: "bob/other"})
 
     def test_failed_collision_move_is_finished_by_the_next_on_merge(self):
         from scripts.on_merge import run as on_merge

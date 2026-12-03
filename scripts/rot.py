@@ -34,7 +34,10 @@ from scripts.devstream.quality import (
 from scripts.devstream.stats import ensure_branch, read_json, update_json
 from scripts.validate_data import validate
 
-CHECKED = {"live", "warned", "archived"}
+# A rename collision may only merge these: a moderator's hidden, superseded or flagged stays as set.
+MERGEABLE = {"live", "warned", "archived"}
+# Flagged entries stay listed, so a gone repo must still leave; a warning is left to the moderator reviewing it.
+CHECKED = MERGEABLE | {"flagged"}
 # GitHub's primary limit resets hourly; a longer wait than that is something else.
 MAX_WAIT = 3600
 GRACE = timedelta(days=30)
@@ -190,8 +193,8 @@ def plan_rot(entries, results, now, rot_state):
     out, actions = [], []
     for group in groups.values():
         if len(group) > 1:
-            # Two entries now name one repo. Never let that undo a moderator's hidden or superseded.
-            if any(g["status"] not in CHECKED for g in group):
+            # Two entries now name one repo. Never let that undo a moderator's hidden, superseded or flagged.
+            if any(g["status"] not in MERGEABLE for g in group):
                 logging.warning("rename collision with an unchecked entry: %s", [g["repo"] for g in group])
                 out += group
                 continue

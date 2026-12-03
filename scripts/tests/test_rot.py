@@ -192,6 +192,21 @@ class PlanTest(unittest.TestCase):
         new, actions, _ = plan_rot([e, hidden], {"alice/tool": ok("bob/kept")}, NOW, {})
         self.assertEqual((new, actions), ([e, hidden], []))
 
+    def test_flagged_entry_is_removed_when_gone_but_never_warned(self):
+        e = entry(status="flagged")
+        state = {"alice/tool": {"first_seen": iso(NOW), "reason": "x", "notified": True}}
+        new, actions, _ = plan_rot([e], {"alice/tool": gone()}, NOW + timedelta(days=7), state)
+        self.assertEqual((new, kinds(actions)), ([], [("remove", "alice/tool")]))
+        # A warning would overwrite the moderator's flag; it stays flagged for them to decide.
+        for r in (warn(), ok()):
+            self.assertEqual(plan_rot([e], {"alice/tool": r}, NOW, {})[:2], ([e], []), r.rot)
+
+    def test_rename_onto_flagged_entry_changes_nothing(self):
+        flagged = entry("bob/kept", status="flagged", issue=2)
+        e = entry()
+        new, actions, _ = plan_rot([e, flagged], {"alice/tool": ok("bob/kept"), "bob/kept": ok("bob/kept")}, NOW, {})
+        self.assertEqual((new, actions), ([e, flagged], []))
+
     def test_case_only_rename_keeps_stats_key(self):
         new, actions, _ = plan_rot([entry()], {"alice/tool": ok("Alice/Tool")}, NOW, {})
         self.assertEqual(new[0]["repo"], "Alice/Tool")

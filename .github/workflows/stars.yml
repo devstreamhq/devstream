@@ -8,6 +8,11 @@ on:
 
 permissions: {}
 
+# Cron and the scheduler Worker both start this; the duplicate-issue guard is a search, so never run two at once.
+concurrency:
+  group: stars
+  cancel-in-progress: false
+
 jobs:
   stars:
     runs-on: ubuntu-latest

@@ -103,7 +103,9 @@ def _check(link: str, text: str, gh, now: datetime, entries: list[Entry],
     if not result.exists:
         reasons.append(NOT_FOUND)
     else:
-        dup = find(entries, result.canonical)
+        # By ID too: a listed repo renamed since the last health check is still listed under its old name.
+        dup = find(entries, result.canonical) or next(
+            (e for e in entries if result.repo_id is not None and e.get("repo_id") == result.repo_id), None)
         if dup:
             return [_dup_reason(dup)], result.canonical, None, None
         reasons += result.failures

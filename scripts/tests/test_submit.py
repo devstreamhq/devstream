@@ -98,6 +98,13 @@ class DecideTest(unittest.TestCase):
         self.assertFalse(d.ok)
         self.assertIn("This repo is already on the list.", d.reasons)
 
+    def test_duplicate_by_repo_id_rejected(self):
+        # Listed as a/old, renamed to alice/tool before the health check followed it.
+        old = {**entry("a/old"), "repo_id": 4242}
+        d = run(entries=[old])
+        self.assertFalse(d.ok)
+        self.assertEqual(d.reasons, ["This repo is already on the list."])
+
     def test_archived_duplicate_message(self):
         for status in ("archived", "superseded"):
             d = run(entries=[entry(status=status)])
@@ -588,7 +595,7 @@ class SeedCliTest(unittest.TestCase):
 
     def test_resume_skips_decided_rows_and_retries_undecided(self):
         self.main(gh(extra={"GET /repos/flaky/api": self.flaky}))
-        g = gh(extra={"GET /repos/flaky/api": repo(full_name="flaky/api"),
+        g = gh(extra={"GET /repos/flaky/api": repo(full_name="flaky/api", id=5151),
                       "GET /repos/flaky/api/readme": b64(README),
                       "GET /repos/flaky/api/community/profile": {"files": {"contributing": {}, "code_of_conduct": {}}}})
         self.main(g)

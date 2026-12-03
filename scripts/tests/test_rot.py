@@ -328,9 +328,10 @@ class PrepareTest(unittest.TestCase):
         self.assertEqual(g.slept, [0])
         self.assertEqual(kinds([Action(**a) for a in plan["actions"]]), [("warn", "alice/tool"), ("warn", "bob/other")])
 
-    def test_rate_limit_over_an_hour_away_aborts_without_waiting(self):
+    def test_rate_limit_past_the_token_life_aborts_without_waiting(self):
+        # 58 minutes away: the App token would expire during the wait, so the retry could only 401.
         def check(full, gh, now, mode, **kw):
-            raise RateLimited(int(time.time()) + 2 * 3600)
+            raise RateLimited(int(time.time()) + 58 * 60)
 
         g = FakeGitHub(routes())
         with self.assertRaises(RateLimited):

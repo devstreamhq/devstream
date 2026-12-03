@@ -38,8 +38,9 @@ from scripts.validate_data import validate
 MERGEABLE = {"live", "warned", "archived"}
 # Flagged entries stay listed, so a gone repo must still leave; a warning is left to the moderator reviewing it.
 CHECKED = MERGEABLE | {"flagged"}
-# GitHub's primary limit resets hourly; a longer wait than that is something else.
-MAX_WAIT = 3600
+# The workflow's App token lives an hour from about when prepare starts; a call after that gets a 401.
+# shortcut: a wait that would outlive the token fails now instead; past ~700 entries, re-mint the token mid-run.
+TOKEN_LIFE = 3300
 GRACE = timedelta(days=30)
 # A second sighting this much later confirms a removal, so a blip never deletes an entry.
 CONFIRM = timedelta(days=6)
@@ -231,6 +232,7 @@ def select(entries, raw):
 
 def prepare(gh, now, path=DEFAULT_PATH, repo=None, check=check_repo) -> dict:
     """Check, plan and write the new entries.json locally. Any other GitHubError aborts before a write."""
+    token_expires = time.time() + TOKEN_LIFE
     entries = load(path)
     targets = [e for e in select(entries, repo) if e["status"] in CHECKED]
     ensure_branch(gh)
@@ -263,7 +265,7 @@ def prepare(gh, now, path=DEFAULT_PATH, repo=None, check=check_repo) -> dict:
                 undecided[normalize_repo(e["repo"])] = str(exc)
             except RateLimited as exc:
                 # Past ~700 entries the check outruns the hourly budget: wait for the reset, then retry this entry once.
-                if waited or exc.reset_at - time.time() > MAX_WAIT:
+                if waited or exc.reset_at > token_expires:
                     raise
                 gh.sleep(max(0, exc.reset_at - time.time()))
                 continue

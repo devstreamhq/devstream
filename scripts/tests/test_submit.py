@@ -26,10 +26,8 @@ from scripts.tests.test_quality import README, b64, iso, repo
 
 NOW = datetime(2026, 11, 5, 12, 0, tzinfo=timezone.utc)
 R = "/repos/alice/tool"
-SEARCH = (
-    "GET /search/issues?q=repo:devstreamhq/devstream+label:submission"
-    "+author:carol+created:>=2026-10-29&per_page=100"
-)
+SEARCH = ("GET /repos/devstreamhq/devstream/issues?creator=carol&labels=submission&state=all"
+          "&since=2026-10-29T12%3A00%3A00Z&per_page=100")
 
 
 def body(repo_="https://github.com/alice/tool", category="Developer Tools",
@@ -50,7 +48,8 @@ def gh(count=1, repo_kw=None, extra=None):
     routes = {
         "GET /orgs/devstreamhq/blocks": [],
         "GET /users/carol": {"created_at": iso(NOW - timedelta(days=400)), "public_repos": 3, "type": "User"},
-        SEARCH: {"total_count": count, "items": [{"number": 7}] + [{"number": 100 + k} for k in range(count - 1)]},
+        SEARCH: [{"number": n, "created_at": iso(NOW - timedelta(days=1))}
+                 for n in [7] + [100 + k for k in range(count - 1)]],
         f"GET {R}": repo(**(repo_kw or {})),
         f"GET {R}/community/profile": {"files": {"contributing": {}, "code_of_conduct": {}}},
         f"GET {R}/readme": b64(README),
@@ -122,11 +121,18 @@ class DecideTest(unittest.TestCase):
         self.assertEqual(d.reasons, [RATE_LIMIT])
         self.assertEqual(RATE_LIMIT, "You've hit the limit of 3 submissions a week. Try again in a few days.")
 
-    def test_weekly_limit_does_not_rely_on_search_seeing_this_issue(self):
-        # Search lags: three earlier submissions, and this one not indexed yet.
-        lagging = {"total_count": 3, "items": [{"number": 100}, {"number": 101}, {"number": 102}]}
+    def test_weekly_limit_does_not_rely_on_the_list_holding_this_issue(self):
+        # Three earlier submissions, and this one missing from the list.
+        lagging = [{"number": n, "created_at": iso(NOW - timedelta(days=1))} for n in (100, 101, 102)]
         d = run(g=gh(extra={SEARCH: lagging}))
         self.assertEqual(d.reasons, [RATE_LIMIT])
+
+    def test_weekly_limit_ignores_older_issues_and_pull_requests(self):
+        # since= matches on updated_at, so an old issue commented on this week comes back too.
+        listed = [{"number": 7, "created_at": iso(NOW)}, {"number": 100, "created_at": iso(NOW - timedelta(days=8))},
+                  {"number": 101, "created_at": iso(NOW), "pull_request": {}},
+                  {"number": 102, "created_at": iso(NOW)}, {"number": 103, "created_at": iso(NOW)}]
+        self.assertTrue(run(g=gh(extra={SEARCH: listed})).ok)
 
     def test_collects_multiple_repo_failures(self):
         g = gh(repo_kw={"archived": True, "license": None, "pushed_at": iso(NOW - timedelta(days=200))})

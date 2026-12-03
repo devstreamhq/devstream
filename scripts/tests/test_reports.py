@@ -72,8 +72,8 @@ REAL = {"fork": False, "size": 40, "created_at": iso(NOW - timedelta(days=200))}
 
 
 def search_key(login):
-    return (f"GET /search/issues?q=repo:devstreamhq/devstream+label:report+author:{login}"
-            "+created:>=2026-11-04T12:00:00Z&per_page=100")
+    return (f"GET /repos/devstreamhq/devstream/issues?creator={login}&labels=report&state=all"
+            "&since=2026-11-04T12%3A00%3A00Z&per_page=100")
 
 
 def gh(counts=None, extra=None, edited=(), current=7):
@@ -84,8 +84,8 @@ def gh(counts=None, extra=None, edited=(), current=7):
                                          "public_repos": repos + forks, "type": "User"}
         routes[f"GET /users/{login}/repos?type=owner&per_page=100"] = (
             [REAL] * repos + [{**REAL, "fork": True}] * forks)
-        items = [{"number": current}] + [{"number": 100 + k} for k in range((counts or {}).get(login, 0))]
-        routes[search_key(login)] = {"total_count": len(items), "items": items}
+        numbers = [current] + [100 + k for k in range((counts or {}).get(login, 0))]
+        routes[search_key(login)] = [{"number": n, "created_at": iso(NOW - timedelta(hours=1))} for n in numbers]
 
     def activity(v):
         total = USERS[v["login"]][2]

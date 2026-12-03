@@ -355,7 +355,8 @@ def finish(gh, plan: dict, now: datetime | None = None) -> None:
     actions = [Action(**a) for a in plan["actions"]]
     moves = {a.key: normalize_repo(a.repo) for a in actions
              if a.kind == "rename" and a.key != normalize_repo(a.repo)}
-    dropped = {a.key for a in actions if a.kind == "drop"}
+    # A removed entry's thread goes too, or whoever later lists a repo at that name inherits its Likes.
+    dropped = {a.key for a in actions if a.kind in ("drop", "remove")}
 
     def rekey(data):
         # Drop first: the kept entry may be moving onto the dropped one's key.
@@ -391,7 +392,8 @@ def finish(gh, plan: dict, now: datetime | None = None) -> None:
             logging.exception("could not write %s", path)
             failed.add(path)
     # A title must match a key that is stored, or will be once on_merge replays the pending record.
-    retitle = {"rename": not {"discussions.json", "renames.json"} <= failed, "drop": "discussions.json" not in failed}
+    gone = "discussions.json" not in failed
+    retitle = {"rename": not {"discussions.json", "renames.json"} <= failed, "drop": gone, "remove": gone}
     posted, notified = _post(gh, actions, numbers, retitle)
     total = len(failed) + posted + _mark_notified(gh, notified, plan["rot_state"])
     if total:
@@ -437,7 +439,7 @@ def _post(gh, actions, numbers: dict, retitle: dict | None = None) -> tuple[int,
             if d is not None:
                 if a.kind != "rename":
                     gh.graphql(_COMMENT, {"discussionId": d["id"], "body": a.message})
-                if a.kind in ("rename", "drop") and (retitle or {}).get(a.kind, True):
+                if a.kind in ("rename", "drop", "remove") and (retitle or {}).get(a.kind, True):
                     # "Removed: " can never normalise to a listed repo, so on_merge won't adopt the thread.
                     title = a.repo if a.kind == "rename" else f"{REMOVED_PREFIX}{a.repo}"
                     gh.graphql(_RETITLE, {"discussionId": d["id"], "title": title})

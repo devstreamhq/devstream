@@ -18,7 +18,7 @@ from scripts.devstream.quality import (
     Undecided,
     check_repo,
 )
-from scripts.rot import Action, finish, open_reviews, plan_rot, pr_body, prepare, select
+from scripts.rot import REMOVED_PREFIX, Action, finish, open_reviews, plan_rot, pr_body, prepare, select
 from scripts.tests.fake_gh import FakeGitHub, Redirect
 
 NOW = datetime(2026, 11, 5, 6, 0, tzinfo=timezone.utc)
@@ -822,6 +822,16 @@ class FinishTest(unittest.TestCase):
             finish(g, self.plan([Action("drop", "bob/kept", "Merged", "bob/kept")]), now=NOW)
         self.assertEqual(titles, {6: "bob/kept"})
         self.assertEqual([c["body"] for c in self.gql(g, "CommentOnEntry")], ["Merged"])
+
+    def test_removed_entry_gives_up_its_thread(self):
+        # Whoever later lists a repo at this name starts a new thread, not with these Likes.
+        titles = {5: "acme/tool", 6: "bob/other"}
+        r, state = store({"discussions.json": {"acme/tool": 5, "bob/other": 6},
+                          "likes.json": {"acme/tool": {"likes": 500}}}, threads(titles))
+        finish(FakeGitHub(r), self.plan([Action("remove", "acme/tool", "Gone", "acme/tool")]), now=NOW)
+        self.assertEqual(state["discussions.json"], {"bob/other": 6})
+        self.assertEqual(state["likes.json"], {})
+        self.assertEqual(titles, {5: f"{REMOVED_PREFIX}acme/tool", 6: "bob/other"})
 
     def test_failed_collision_move_is_finished_by_the_next_on_merge(self):
         from scripts.on_merge import run as on_merge

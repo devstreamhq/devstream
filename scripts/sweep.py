@@ -95,17 +95,24 @@ def _close_rot_prs(gh, now) -> None:
         _delete_branch(gh, head["ref"])
 
 
-def _latest_full_run(gh, query) -> datetime | None:
-    # shortcut: looks at the newest 100 runs only; fine while one-repo re-checks stay rare.
-    page = gh.get(f"{API}/actions/workflows/rot.yml/runs?{query}per_page=100")["workflow_runs"]
-    return max((_parse(r["created_at"]) for r in page if r.get("display_title") == FULL_ROT), default=None)
+def _latest_full_run(gh, query, now) -> datetime | None:
+    # Pages back until a full run turns up or runs pass ROT_DUE: "dead" reports can queue 72 one-repo checks a day.
+    for n in range(1, 11):
+        url = f"{API}/actions/workflows/rot.yml/runs?{query}per_page=100" + (f"&page={n}" if n > 1 else "")
+        page = gh.get(url)["workflow_runs"]
+        full = [_parse(r["created_at"]) for r in page if r.get("display_title") == FULL_ROT]
+        if full:
+            return max(full)
+        if len(page) < 100 or now - _parse(page[-1]["created_at"]) > ROT_DUE:
+            return None
+    return None
 
 
 def _rot_overdue(gh, now) -> bool:
-    ok = _latest_full_run(gh, "status=success&")
+    ok = _latest_full_run(gh, "status=success&", now)
     if ok is not None and now - ok <= ROT_DUE:
         return False
-    latest = _latest_full_run(gh, "")
+    latest = _latest_full_run(gh, "", now)
     return latest is None or now - latest > ROT_RETRY
 
 

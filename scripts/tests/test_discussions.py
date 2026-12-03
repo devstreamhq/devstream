@@ -52,6 +52,15 @@ class Mentions(unittest.TestCase):
         self.assertIsNone(re.search(r"@\w", g.calls[0][2]["body"]))
 
 
+    def test_body_has_no_issue_reference(self):
+        import re
+        g = gh()
+        ensure_discussion({"repo": "o/r", "description": "Beats torvalds/linux#1, fixes gh-12 and #3. Built for C#."},
+                          g, "R", "C", {})
+        body = g.calls[0][2]["body"]
+        self.assertIsNone(re.search(r"#\d|(?i:gh)-\d", body))
+        self.assertIn("C#", body)
+
 class Category(unittest.TestCase):
     def test_finds_by_slug(self):
         g = FakeGitHub({"GRAPHQL LikesCategory": {"repository": {"id": "R9", "discussionCategories": {

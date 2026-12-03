@@ -141,6 +141,11 @@ class SubmitTest(unittest.TestCase):
         r = run(gh(fork, extra={"GET /repos/bob/orig/compare/dev...alice:main": {"ahead_by": 3}}))
         self.assertEqual(r.failures, [])
 
+    def test_fork_branch_names_are_encoded(self):
+        fork = {"fork": True, "default_branch": "v1#x", "parent": {"full_name": "bob/orig", "default_branch": "50%/dev"}}
+        r = run(gh(fork, extra={"GET /repos/bob/orig/compare/50%25/dev...alice:v1%23x": {"ahead_by": 3}}))
+        self.assertEqual(r.failures, [])
+
     def test_license_missing_or_not_osi(self):
         for lic in ({"spdx_id": "NONE"}, {"spdx_id": "LicenseRef-custom"}):
             r = run(gh({"license": lic}))

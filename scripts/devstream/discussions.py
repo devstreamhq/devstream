@@ -1,3 +1,5 @@
+import re
+
 from scripts.devstream.entries import normalize_repo
 from scripts.devstream.gh import GitHubError
 
@@ -68,9 +70,12 @@ def ensure_discussion(entry, gh, repo_id: str, category_id: str, existing: dict[
     key = normalize_repo(repo)
     if key in existing:
         return existing[key]
-    # The description already passed the filter in description.py.
+    # The description already passed the filter in description.py. A zero-width space after @, #
+    # and GH- stops GitHub turning "a/b#1" or "GH-12" into a link that pings someone else's issue.
+    text = re.sub(r"(?i)(?<=GH)-(?=\d)", chr(0x200b) + "-", entry["description"])
+    text = text.replace("@", "@" + chr(0x200b)).replace("#", "#" + chr(0x200b))
     body = (
-        f"{entry['description'].replace('@', '@' + chr(0x200b))}\n\n"
+        f"{text}\n\n"
         f"**Repo:** https://github.com/{repo}\n\n"
         f"React with 👍 to Like it. {COUNTS}\n\n"
         f"See where it ranks: {SITE}"

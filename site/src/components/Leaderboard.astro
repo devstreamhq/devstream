@@ -106,6 +106,7 @@ const split = (repo: string) => {
                 return (
                   <tr
                     class={e.rank === 1 ? "first" : undefined}
+                    hidden={i >= 20}
                     data-i={i}
                     data-likes={e.likes}
                     data-delta={e.delta_7d}
@@ -118,13 +119,13 @@ const split = (repo: string) => {
                   >
                     <td class="rank">
                       <span class="rk">{e.rank ?? "–"}</span>
-                      {e.rank_delta_7d > 0 && (
+                      {e.likes > 0 && e.rank_delta_7d > 0 && (
                         <span class="mv up">
                           ▲{e.rank_delta_7d}
                           <span class="sr-only"> places this week</span>
                         </span>
                       )}
-                      {e.rank_delta_7d < 0 && (
+                      {e.likes > 0 && e.rank_delta_7d < 0 && (
                         <span class="mv down">
                           ▼{-e.rank_delta_7d}
                           <span class="sr-only"> places this week</span>
@@ -187,7 +188,7 @@ const split = (repo: string) => {
                           <span class="t">Like</span>
                         </a>
                       ) : (
-                        <span class="like" aria-disabled="true">
+                        <span class="like off">
                           <Fragment set:html={iconUse("thumbsup")} />
                           <span class="t">Likes open soon</span>
                         </span>

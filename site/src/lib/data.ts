@@ -69,9 +69,11 @@ const date = (v: unknown) =>
 function avatar(v: unknown) {
   try {
     const u = new URL(String(v));
-    return u.protocol === "https:" && u.host === "avatars.githubusercontent.com"
-      ? u.href
-      : null;
+    if (u.protocol !== "https:" || u.host !== "avatars.githubusercontent.com")
+      return null;
+    // 72px covers the 36px slot at 2x; GitHub otherwise sends 400px.
+    u.searchParams.set("s", "72");
+    return u.href;
   } catch {
     return null;
   }

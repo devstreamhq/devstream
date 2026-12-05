@@ -5,8 +5,10 @@ import { icon } from "../lib/format.ts";
 interface Props {
   title: string;
   description: string;
+  noindex?: boolean;
+  jsonld?: object;
 }
-const { title, description } = Astro.props;
+const { title, description, noindex = false, jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const submit = "https://github.com/devstreamhq/devstream/issues/new?template=submit-repo.yml";
 ---
@@ -18,23 +20,29 @@ const submit = "https://github.com/devstreamhq/devstream/issues/new?template=sub
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/fonts/MonaSans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/MonaSansDisplaySemiExpanded-Bold.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DevStream" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={new URL("/social-preview.png", Astro.site)} />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:image:alt" content="DevStream: top GitHub repos, ranked by developers" />
     <meta name="twitter:card" content="summary_large_image" />
     <noscript><link rel="stylesheet" href="/nojs.css" /></noscript>
     <script is:inline type="module" src="/app.js"></script>
+    {/* A data block, never executed, so the CSP's script-src does not apply. "<" is escaped so no value can close the tag. */}
+    {jsonld && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonld).replace(/</g, "\\u003c")} />}
   </head>
   <body>
-    <a class="skip" href="#main">Skip to the list</a>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="top">
       <div class="wrap">
         <a class="brand" href="/" aria-label="DevStream home"><img src="/logo.svg" alt="DevStream" width="173" height="28" /></a>

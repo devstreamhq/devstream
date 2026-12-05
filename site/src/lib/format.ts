@@ -14,10 +14,11 @@ export const iconUse = (name: keyof typeof octicons, cls = "") => {
 
 export const num = (n: number) => n.toLocaleString("en-US");
 
+// The k/m cut-off is 999,500, not 1e6, so rounding never prints "1000k".
 export const compact = (n: number) =>
   n < 1000
     ? String(n)
-    : n < 1e6
+    : n < 999_500
       ? `${+(n / 1000).toFixed(n < 1e4 ? 1 : 0)}k`
       : `${+(n / 1e6).toFixed(1)}m`;
 

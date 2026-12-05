@@ -156,7 +156,7 @@ test("avatars must be https on avatars.githubusercontent.com", () => {
   );
   assert.equal(
     entries.find((x) => x.repo === "acme/fast-cli").avatar_url,
-    "https://avatars.githubusercontent.com/u/1?v=4",
+    "https://avatars.githubusercontent.com/u/1?v=4&s=72",
   );
 });
 

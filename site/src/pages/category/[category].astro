@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Leaderboard from "../../components/Leaderboard.astro";
 import { loadAll, liveList } from "../../lib/data.ts";
+import { BLURBS } from "../../lib/blurbs.ts";
 
 export function getStaticPaths() {
   const { entries, categories } = loadAll();
@@ -12,15 +13,53 @@ export function getStaticPaths() {
   }));
 }
 const { cat, categories, live } = Astro.props;
-const list = live.filter((e) => e.category === cat.slug);
+// Rank within the category; the weekly arrows describe the global list, so they don't carry over.
+const list = live
+  .filter((e) => e.category === cat.slug)
+  .map((e, i) => ({ ...e, rank: i + 1, rank_delta_7d: 0 }));
+const blurb = BLURBS[cat.slug] ?? `The ${cat.name} repos developers like most right now, ranked by Likes.`;
+const top = list.slice(0, 3).map((e) => e.repo);
+const url = new URL(`/category/${cat.slug}/`, Astro.site).href;
+const jsonld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": url,
+      url,
+      name: `Top ${cat.name} repos on GitHub`,
+      description: blurb,
+      isPartOf: { "@id": new URL("/#website", Astro.site).href },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: list.length,
+        itemListElement: list.slice(0, 20).map((e) => ({
+          "@type": "ListItem",
+          position: e.rank,
+          url: `https://github.com/${e.repo}`,
+          name: e.repo,
+        })),
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "DevStream", item: new URL("/", Astro.site).href },
+        { "@type": "ListItem", position: 2, name: cat.name, item: url },
+      ],
+    },
+  ],
+};
 ---
 
-<Base title={`Top ${cat.name} repos on DevStream`} description={`The ${cat.name} repos developers like most right now, ranked by Likes.`}>
+<Base title={`Top ${cat.name} repos on GitHub, ranked by developers · DevStream`} description={blurb} jsonld={jsonld}>
   <section class="hero">
     <div class="wrap">
-      <h1>{cat.name}</h1>
+      <h1>Top {cat.name} repos</h1>
+      <p>{blurb}</p>
       <p>
         {list.length === 0 ? "Nothing here yet. The first repo you submit in this category goes straight to the top." : `${list.length} ${list.length === 1 ? "repo" : "repos"}, ranked by the developers who like them.`}
+        {top.length > 0 && ` Leading right now: ${top.join(", ")}.`}
       </p>
     </div>
   </section>

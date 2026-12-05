@@ -73,7 +73,7 @@ test("no inline script, style or handler survives the CSP", () => {
     const html = readFileSync(f, "utf8");
     for (const tag of html.match(/<script\b[^>]*>/gi) ?? []) {
       assert.ok(
-        /\bsrc=/.test(tag) || /type="application\/json"/.test(tag),
+        /\bsrc=/.test(tag) || /type="application\/(?:ld\+)?json"/.test(tag),
         `${f}: ${tag}`,
       );
     }
@@ -175,4 +175,26 @@ test("robots.txt, sitemap.xml and 404.html are real files", () => {
       p,
     );
   assert.ok(read("404.html").includes("Page not found"));
+  assert.match(
+    sitemap,
+    /<loc>https:\/\/devstream\.jamesconway\.dev\/<\/loc><lastmod>/,
+  );
+});
+
+test("the 404 page is noindex with no canonical", () => {
+  const html = read("404.html");
+  assert.ok(html.includes('<meta name="robots" content="noindex">'));
+  assert.ok(!html.includes('rel="canonical"'));
+});
+
+test("list pages carry valid JSON-LD and their own intro", () => {
+  for (const p of ["index.html", "category/ai-ml/index.html"]) {
+    const html = read(p);
+    const m = html.match(
+      /<script type="application\/ld\+json">([\s\S]*?)<\/script>/,
+    );
+    assert.ok(m, p);
+    assert.equal(JSON.parse(m[1])["@context"], "https://schema.org", p);
+  }
+  assert.ok(read("category/ai-ml/index.html").includes("Model runners"));
 });

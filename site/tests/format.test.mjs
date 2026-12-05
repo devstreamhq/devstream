@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { centralStamp, lastCount } from "../src/lib/format.ts";
+import { centralStamp, compact, lastCount } from "../src/lib/format.ts";
 
 test("centralStamp shows CST in winter", () => {
   assert.equal(
@@ -25,4 +25,12 @@ test("lastCount uses the last Likes run, else the build time", () => {
   for (const bad of [undefined, "", "null", "yesterday", "2026-11-07"]) {
     assert.equal(lastCount(bad, now), now);
   }
+});
+
+test("compact never prints 1000k", () => {
+  assert.equal(compact(999), "999");
+  assert.equal(compact(1234), "1.2k");
+  assert.equal(compact(999_499), "999k");
+  assert.equal(compact(999_500), "1m");
+  assert.equal(compact(2_340_000), "2.3m");
 });

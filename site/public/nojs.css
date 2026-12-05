@@ -1,3 +1,7 @@
 [data-js] {
   display: none !important;
 }
+/* Without the script nothing reveals rows past the first 20, so show them all. */
+#rows tr[hidden] {
+  display: table-row !important;
+}

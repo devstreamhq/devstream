@@ -6,7 +6,9 @@ import { compact } from "../lib/format.ts";
 const list = archivedList(loadAll().entries);
 ---
 
-<Base title="Archive: DevStream" description="Repos that went quiet or were replaced, kept here so the links still lead somewhere.">
+<Base title="Archive: DevStream" description="Repos that went quiet or were replaced, kept here so the links still lead somewhere."
+  noindex={list.length === 0}
+>
   <div class="wrap page">
     <h1>The archive</h1>
     <p>

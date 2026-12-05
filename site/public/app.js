@@ -10,7 +10,13 @@ q?.addEventListener("keydown", (e) => {
     location.href = "/?q=" + encodeURIComponent(q.value.trim());
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "/" && !/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) {
+  if (
+    e.key === "/" &&
+    !e.ctrlKey &&
+    !e.metaKey &&
+    !e.altKey &&
+    !/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)
+  ) {
     e.preventDefault();
     q?.focus();
   }
@@ -48,15 +54,17 @@ if (rows) {
         (!t || r.dataset.q.includes(t)),
     );
     list.sort((a, b) => dir * (n(a, key) - n(b, key)) || n(a, "i") - n(b, "i"));
-    rows.append(...list, ...all.filter((r) => !list.includes(r)));
-    all.forEach((r) => (r.hidden = !list.slice(0, limit).includes(r)));
+    const inList = new Set(list);
+    const shown = new Set(list.slice(0, limit));
+    rows.append(...list, ...all.filter((r) => !inList.has(r)));
+    all.forEach((r) => (r.hidden = !shown.has(r)));
     more.hidden = list.length <= limit;
     // An empty Trending tab with no filters on is quiet, not a failed search.
     const quiet = !list.length && tab === "trending" && !t && !lang.value;
     $("none").hidden = list.length > 0 || quiet;
     $("none-trending").hidden = !quiet;
     $("count").textContent =
-      `${Math.min(limit, list.length)} of ${list.length} repos`;
+      `${Math.min(limit, list.length)} of ${list.length} ${list.length === 1 ? "repo" : "repos"}`;
     for (const th of heads) {
       const on = COL[th.dataset.sort] === key;
       th.setAttribute(

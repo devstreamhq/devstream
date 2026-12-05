@@ -10,11 +10,36 @@ const live = liveList(entries);
 const climber = trending(entries)[0];
 const built = lastCount(process.env.LIKES_AT);
 const stamp = centralStamp(built);
+const home = new URL("/", Astro.site).href;
+const jsonld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${home}#website`,
+      url: home,
+      name: "DevStream",
+      description: "A live leaderboard of open source repos, ordered by Likes from real developers rather than years of stars.",
+    },
+    {
+      "@type": "ItemList",
+      name: "Top GitHub repos, ranked by developers",
+      numberOfItems: live.length,
+      itemListElement: live.slice(0, 20).map((e) => ({
+        "@type": "ListItem",
+        position: e.rank,
+        url: `https://github.com/${e.repo}`,
+        name: e.repo,
+      })),
+    },
+  ],
+};
 ---
 
 <Base
   title="DevStream: top GitHub repos, ranked by developers"
   description="A live leaderboard of open source repos, ordered by Likes from real developers rather than years of stars."
+  jsonld={jsonld}
 >
   <section class="hero">
     <div class="wrap hero-grid">

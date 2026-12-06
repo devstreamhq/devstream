@@ -1263,8 +1263,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 243,
-    "rank_delta_7d": 15
+    "rank": 242,
+    "rank_delta_7d": 16
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
@@ -1753,8 +1753,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 276,
-    "rank_delta_7d": 0
+    "rank": 277,
+    "rank_delta_7d": -1
   },
   "moby/moby": {
     "delta_7d": 0,
@@ -2873,8 +2873,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 277,
-    "rank_delta_7d": 0
+    "rank": 276,
+    "rank_delta_7d": 1
   },
   "traefik/traefik": {
     "delta_7d": 0,
@@ -3034,8 +3034,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 242,
-    "rank_delta_7d": 0
+    "rank": 243,
+    "rank_delta_7d": -1
   },
   "vercel/turborepo": {
     "delta_7d": 0,

@@ -297,8 +297,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 241,
-    "rank_delta_7d": 0
+    "rank": 242,
+    "rank_delta_7d": -1
   },
   "avajs/ava": {
     "delta_7d": 0,
@@ -1263,8 +1263,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 242,
-    "rank_delta_7d": 16
+    "rank": 240,
+    "rank_delta_7d": 18
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
@@ -1522,8 +1522,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 240,
-    "rank_delta_7d": 0
+    "rank": 241,
+    "rank_delta_7d": -1
   },
   "langchain-ai/langchain": {
     "delta_7d": 0,
@@ -2684,8 +2684,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 81,
-    "rank_delta_7d": 0
+    "rank": 82,
+    "rank_delta_7d": -1
   },
   "sqlc-dev/sqlc": {
     "delta_7d": 0,
@@ -2978,8 +2978,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 82,
-    "rank_delta_7d": 2
+    "rank": 81,
+    "rank_delta_7d": 3
   },
   "usebruno/bruno": {
     "delta_7d": 0,

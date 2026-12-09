@@ -284,7 +284,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 142,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "astral-sh/uv": {
     "delta_7d": 0,
@@ -319,14 +319,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 84,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "axios/axios": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 59,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "babel/babel": {
     "delta_7d": 0,
@@ -445,7 +445,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 48,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "charmbracelet/bubbletea": {
     "delta_7d": 0,
@@ -584,8 +584,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 217,
-    "rank_delta_7d": -1
+    "rank": 218,
+    "rank_delta_7d": -2
   },
   "conventional-changelog/commitlint": {
     "delta_7d": 0,
@@ -675,8 +675,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 140,
-    "rank_delta_7d": -1
+    "rank": 141,
+    "rank_delta_7d": -2
   },
   "deepspeedai/deepspeed": {
     "delta_7d": 0,
@@ -1110,7 +1110,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 58,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "google/googletest": {
     "delta_7d": 0,
@@ -1502,7 +1502,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 220,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "ktorio/ktor": {
     "delta_7d": 0,
@@ -1796,7 +1796,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 219,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "mrdoob/three.js": {
     "delta_7d": 0,
@@ -2243,8 +2243,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 141,
-    "rank_delta_7d": -1
+    "rank": 140,
+    "rank_delta_7d": 0
   },
   "primer/octicons": {
     "delta_7d": 0,
@@ -2601,14 +2601,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 144,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "shadcn-ui/ui": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 47,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "sharkdp/bat": {
     "delta_7d": 0,
@@ -2979,7 +2979,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 81,
-    "rank_delta_7d": 3
+    "rank_delta_7d": 2
   },
   "usebruno/bruno": {
     "delta_7d": 0,
@@ -3174,8 +3174,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 218,
-    "rank_delta_7d": 0
+    "rank": 217,
+    "rank_delta_7d": 1
   },
   "zitadel/zitadel": {
     "delta_7d": 0,

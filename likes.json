@@ -360,8 +360,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 288,
-    "rank_delta_7d": 0
+    "rank": 289,
+    "rank_delta_7d": -1
   },
   "blakeblackshear/frigate": {
     "delta_7d": 0,
@@ -1263,8 +1263,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 237,
-    "rank_delta_7d": 21
+    "rank": 236,
+    "rank_delta_7d": 22
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
@@ -1641,8 +1641,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 287,
-    "rank_delta_7d": 0
+    "rank": 288,
+    "rank_delta_7d": -1
   },
   "meirwah/awesome-incident-response": {
     "delta_7d": 0,
@@ -2012,8 +2012,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 72,
-    "rank_delta_7d": 0
+    "rank": 71,
+    "rank_delta_7d": 1
   },
   "openhands/openhands": {
     "delta_7d": 0,
@@ -2355,8 +2355,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 289,
-    "rank_delta_7d": 3
+    "rank": 287,
+    "rank_delta_7d": 5
   },
   "ranger/ranger": {
     "delta_7d": 0,
@@ -2453,8 +2453,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 236,
-    "rank_delta_7d": -1
+    "rank": 237,
+    "rank_delta_7d": -2
   },
   "renovatebot/renovate": {
     "delta_7d": 0,
@@ -2726,8 +2726,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 71,
-    "rank_delta_7d": 0
+    "rank": 72,
+    "rank_delta_7d": -1
   },
   "stretchr/testify": {
     "delta_7d": 0,

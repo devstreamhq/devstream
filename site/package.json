@@ -12,8 +12,8 @@
     "test": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test tests/*.test.mjs"
   },
   "dependencies": {
-    "@primer/octicons": "19.42.0",
-    "astro": "7.4.7"
+    "@primer/octicons": "19.43.0",
+    "astro": "7.4.14"
   },
   "devDependencies": {
     "wrangler": "4.157.0"

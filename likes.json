@@ -67,7 +67,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 186,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "akullpp/awesome-java": {
     "delta_7d": 0,
@@ -200,7 +200,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 104,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "apache/flink": {
     "delta_7d": 0,
@@ -284,7 +284,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 143,
-    "rank_delta_7d": -1
+    "rank_delta_7d": -2
   },
   "astral-sh/uv": {
     "delta_7d": 0,
@@ -473,7 +473,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 105,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "chef/chef": {
     "delta_7d": 0,
@@ -529,7 +529,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 352,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "cockpit-project/cockpit": {
     "delta_7d": 0,
@@ -599,7 +599,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 103,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 0
   },
   "crewaiinc/crewai": {
     "delta_7d": 0,
@@ -725,7 +725,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 75,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "dokku/dokku": {
     "delta_7d": 0,
@@ -921,7 +921,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 92,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "filosottile/age": {
     "delta_7d": 0,
@@ -984,7 +984,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 131,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "gethomepage/homepage": {
     "delta_7d": 0,
@@ -1019,14 +1019,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 129,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "ghostty-org/ghostty": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 112,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "gin-gonic/gin": {
     "delta_7d": 0,
@@ -1054,7 +1054,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 250,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "glanceapp/glance": {
     "delta_7d": 0,
@@ -1081,8 +1081,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 193,
-    "rank_delta_7d": 0
+    "rank": 192,
+    "rank_delta_7d": 1
   },
   "gohugoio/hugo": {
     "delta_7d": 0,
@@ -1194,7 +1194,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 255,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "heynickc/awesome-ddd": {
     "delta_7d": 0,
@@ -1222,7 +1222,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 227,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "huggingface/transformers": {
     "delta_7d": 0,
@@ -1264,14 +1264,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 235,
-    "rank_delta_7d": 21
+    "rank_delta_7d": 13
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 249,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "intuitem/ciso-assistant-community": {
     "delta_7d": 0,
@@ -1341,7 +1341,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 144,
-    "rank_delta_7d": -3
+    "rank_delta_7d": -2
   },
   "jellyfin/jellyfin": {
     "delta_7d": 0,
@@ -1488,7 +1488,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 196,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "kong/kong": {
     "delta_7d": 0,
@@ -1866,7 +1866,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 251,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "netdata/netdata": {
     "delta_7d": 0,
@@ -1936,7 +1936,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 257,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "ohmyzsh/ohmyzsh": {
     "delta_7d": 0,
@@ -2048,7 +2048,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 252,
-    "rank_delta_7d": -3
+    "rank_delta_7d": -2
   },
   "openvoxproject/openvox": {
     "delta_7d": 0,
@@ -2069,14 +2069,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 353,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "pallets/flask": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 93,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "pandas-dev/pandas": {
     "delta_7d": 0,
@@ -2167,7 +2167,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 266,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "pmndrs/zustand": {
     "delta_7d": 0,
@@ -2265,7 +2265,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 236,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "prometheus/node_exporter": {
     "delta_7d": 0,
@@ -2363,7 +2363,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 349,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "ray-project/ray": {
     "delta_7d": 0,
@@ -2454,7 +2454,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 238,
-    "rank_delta_7d": -3
+    "rank_delta_7d": -2
   },
   "renovatebot/renovate": {
     "delta_7d": 0,
@@ -2558,8 +2558,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 192,
-    "rank_delta_7d": 4
+    "rank": 193,
+    "rank_delta_7d": 2
   },
   "seleniumhq/selenium": {
     "delta_7d": 0,
@@ -2678,7 +2678,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 228,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "spring-projects/spring-boot": {
     "delta_7d": 0,
@@ -2699,7 +2699,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 267,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "square/moshi": {
     "delta_7d": 0,
@@ -2776,14 +2776,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 254,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "syncthing/syncthing": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 73,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "tabler/tabler-icons": {
     "delta_7d": 0,
@@ -2888,7 +2888,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 187,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "trufflesecurity/trufflehog": {
     "delta_7d": 0,
@@ -2916,7 +2916,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 347,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "twbs/bootstrap": {
     "delta_7d": 0,
@@ -2993,7 +2993,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 113,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "valkey-io/valkey": {
     "delta_7d": 0,
@@ -3042,7 +3042,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 253,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "vitejs/vite": {
     "delta_7d": 0,

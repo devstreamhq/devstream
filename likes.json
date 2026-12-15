@@ -172,7 +172,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 349,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "apache/cassandra": {
     "delta_7d": 0,
@@ -417,7 +417,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 324,
-    "rank_delta_7d": -1
+    "rank_delta_7d": -2
   },
   "certbot/certbot": {
     "delta_7d": 0,
@@ -438,7 +438,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 190,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "chalarangelo/30-seconds-of-code": {
     "delta_7d": 0,
@@ -676,7 +676,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 141,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "deepspeedai/deepspeed": {
     "delta_7d": 0,
@@ -844,7 +844,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 140,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "evanw/esbuild": {
     "delta_7d": 0,
@@ -865,7 +865,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 136,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "expressjs/express": {
     "delta_7d": 0,
@@ -1040,7 +1040,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 322,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "gitlabhq/gitlabhq": {
     "delta_7d": 0,
@@ -1264,7 +1264,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 234,
-    "rank_delta_7d": 8
+    "rank_delta_7d": 6
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
@@ -1292,7 +1292,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 139,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "isc-projects/bind9": {
     "delta_7d": 0,
@@ -1348,7 +1348,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 124,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "jenkinsci/jenkins": {
     "delta_7d": 0,
@@ -1397,7 +1397,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 125,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "juanfont/headscale": {
     "delta_7d": 0,
@@ -1523,7 +1523,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 242,
-    "rank_delta_7d": -2
+    "rank_delta_7d": 0
   },
   "langchain-ai/langchain": {
     "delta_7d": 0,
@@ -1593,7 +1593,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 131,
-    "rank_delta_7d": 9
+    "rank_delta_7d": 4
   },
   "lysine-dev/okhttp": {
     "delta_7d": 0,
@@ -1607,7 +1607,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 179,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "mantinedev/mantine": {
     "delta_7d": 0,
@@ -1718,8 +1718,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 358,
-    "rank_delta_7d": 0
+    "rank": 359,
+    "rank_delta_7d": -1
   },
   "milvus-io/milvus": {
     "delta_7d": 0,
@@ -1873,7 +1873,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 83,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "nextcloud/server": {
     "delta_7d": 0,
@@ -2174,7 +2174,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 126,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "pnpm/pnpm": {
     "delta_7d": 0,
@@ -2202,7 +2202,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 191,
-    "rank_delta_7d": -1
+    "rank_delta_7d": -2
   },
   "portainer/portainer": {
     "delta_7d": 0,
@@ -2342,14 +2342,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 331,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "rails/rails": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 127,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "rancher/rancher": {
     "delta_7d": 0,
@@ -2363,7 +2363,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 347,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 2
   },
   "ray-project/ray": {
     "delta_7d": 0,
@@ -2426,7 +2426,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 330,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "recharts/recharts": {
     "delta_7d": 0,
@@ -2510,7 +2510,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 137,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "rust-lang/rust": {
     "delta_7d": 0,
@@ -2685,7 +2685,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 82,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "sqlc-dev/sqlc": {
     "delta_7d": 0,
@@ -2769,7 +2769,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 176,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "symfony/symfony": {
     "delta_7d": 0,
@@ -2811,7 +2811,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 150,
-    "rank_delta_7d": -3
+    "rank_delta_7d": -2
   },
   "tanstack/table": {
     "delta_7d": 0,
@@ -2867,7 +2867,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 147,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "tokio-rs/axum": {
     "delta_7d": 0,
@@ -2881,7 +2881,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 111,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "trpc/trpc": {
     "delta_7d": 0,
@@ -2979,7 +2979,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 81,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 0
   },
   "usebruno/bruno": {
     "delta_7d": 0,
@@ -3119,7 +3119,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 110,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "webpro/awesome-dotfiles": {
     "delta_7d": 0,
@@ -3167,8 +3167,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 359,
-    "rank_delta_7d": 0
+    "rank": 358,
+    "rank_delta_7d": 1
   },
   "zellij-org/zellij": {
     "delta_7d": 0,

@@ -192,8 +192,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 360,
-    "rank_delta_7d": 0
+    "rank": 361,
+    "rank_delta_7d": -1
   },
   "apache/echarts": {
     "delta_7d": 0,
@@ -346,8 +346,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 111,
-    "rank_delta_7d": 1
+    "rank": 110,
+    "rank_delta_7d": 2
   },
   "binwiederhier/ntfy": {
     "delta_7d": 0,
@@ -612,8 +612,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 361,
-    "rank_delta_7d": 0
+    "rank": 360,
+    "rank_delta_7d": 1
   },
   "cypress-io/cypress": {
     "delta_7d": 0,
@@ -2880,8 +2880,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 110,
-    "rank_delta_7d": 0
+    "rank": 111,
+    "rank_delta_7d": -1
   },
   "trpc/trpc": {
     "delta_7d": 0,

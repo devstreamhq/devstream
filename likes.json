@@ -731,8 +731,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 245,
-    "rank_delta_7d": 0
+    "rank": 246,
+    "rank_delta_7d": -1
   },
   "dolthub/dolt": {
     "delta_7d": 0,
@@ -1382,8 +1382,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 151,
-    "rank_delta_7d": 0
+    "rank": 152,
+    "rank_delta_7d": -1
   },
   "jonataslaw/getx": {
     "delta_7d": 0,
@@ -1865,8 +1865,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 246,
-    "rank_delta_7d": 4
+    "rank": 245,
+    "rank_delta_7d": 5
   },
   "netdata/netdata": {
     "delta_7d": 0,
@@ -2089,8 +2089,8 @@
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
-    "rank": 152,
-    "rank_delta_7d": 1
+    "rank": 151,
+    "rank_delta_7d": 2
   },
   "parcel-bundler/parcel": {
     "delta_7d": 0,

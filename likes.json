@@ -109,7 +109,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 372,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "android/architecture-samples": {
     "delta_7d": 0,
@@ -123,7 +123,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 310,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "android/nowinandroid": {
     "delta_7d": 0,
@@ -361,7 +361,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 286,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "blakeblackshear/frigate": {
     "delta_7d": 0,
@@ -473,7 +473,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 106,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "chef/chef": {
     "delta_7d": 0,
@@ -585,7 +585,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 218,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "conventional-changelog/commitlint": {
     "delta_7d": 0,
@@ -774,7 +774,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 174,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "ebookfoundation/free-programming-books": {
     "delta_7d": 0,
@@ -1439,7 +1439,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 253,
-    "rank_delta_7d": 5
+    "rank_delta_7d": 4
   },
   "kdeldycke/awesome-falsehood": {
     "delta_7d": 0,
@@ -1621,7 +1621,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 417,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "material-components/material-web": {
     "delta_7d": 0,
@@ -1796,7 +1796,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 210,
-    "rank_delta_7d": 4
+    "rank_delta_7d": 3
   },
   "mrdoob/three.js": {
     "delta_7d": 0,
@@ -1852,7 +1852,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 345,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "nestjs/nest": {
     "delta_7d": 0,
@@ -1936,7 +1936,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 259,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "ohmyzsh/ohmyzsh": {
     "delta_7d": 0,
@@ -2300,7 +2300,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 370,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "python-poetry/poetry": {
     "delta_7d": 0,
@@ -2335,7 +2335,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 346,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "radix-ui/primitives": {
     "delta_7d": 0,
@@ -2356,7 +2356,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 288,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "ranger/ranger": {
     "delta_7d": 0,
@@ -2461,7 +2461,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 309,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "restic/restic": {
     "delta_7d": 0,
@@ -2643,7 +2643,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 105,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "siyuan-note/siyuan": {
     "delta_7d": 0,
@@ -2664,7 +2664,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 214,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "solido/awesome-flutter": {
     "delta_7d": 0,
@@ -2769,7 +2769,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 176,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "symfony/symfony": {
     "delta_7d": 0,
@@ -2846,7 +2846,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 419,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "testing-library/react-testing-library": {
     "delta_7d": 0,
@@ -2930,7 +2930,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 219,
-    "rank_delta_7d": -1
+    "rank_delta_7d": -2
   },
   "typesense/typesense": {
     "delta_7d": 0,

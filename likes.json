@@ -228,7 +228,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 233,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "apache/spark": {
     "delta_7d": 0,
@@ -417,7 +417,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 324,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "certbot/certbot": {
     "delta_7d": 0,
@@ -578,14 +578,14 @@
     "flagged": false,
     "likes": 0,
     "rank": 325,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "continuedev/continue": {
     "delta_7d": 0,
     "flagged": false,
     "likes": 0,
     "rank": 218,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "conventional-changelog/commitlint": {
     "delta_7d": 0,
@@ -1131,7 +1131,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 258,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "grafana/grafana": {
     "delta_7d": 0,
@@ -1264,7 +1264,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 232,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "influxdata/influxdb": {
     "delta_7d": 0,
@@ -1327,7 +1327,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 216,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "jaywcjlove/awesome-mac": {
     "delta_7d": 0,
@@ -1439,7 +1439,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 253,
-    "rank_delta_7d": 4
+    "rank_delta_7d": 3
   },
   "kdeldycke/awesome-falsehood": {
     "delta_7d": 0,
@@ -1453,7 +1453,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 116,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "kestra-io/kestra": {
     "delta_7d": 0,
@@ -1509,7 +1509,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 375,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "kubernetes/kubernetes": {
     "delta_7d": 0,
@@ -1677,7 +1677,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 374,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "microsoft/markitdown": {
     "delta_7d": 0,
@@ -1796,7 +1796,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 209,
-    "rank_delta_7d": 4
+    "rank_delta_7d": 3
   },
   "mrdoob/three.js": {
     "delta_7d": 0,
@@ -2034,7 +2034,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 379,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "openshift/microshift": {
     "delta_7d": 0,
@@ -2153,7 +2153,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 192,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "pixijs/pixijs": {
     "delta_7d": 0,
@@ -2181,7 +2181,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 213,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "podman-container-tools/podman": {
     "delta_7d": 0,
@@ -2202,7 +2202,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 191,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "portainer/portainer": {
     "delta_7d": 0,
@@ -2251,7 +2251,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 420,
-    "rank_delta_7d": 0
+    "rank_delta_7d": -1
   },
   "prisma/orm": {
     "delta_7d": 0,
@@ -2321,7 +2321,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 378,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "qdrant/qdrant": {
     "delta_7d": 0,
@@ -2580,7 +2580,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 373,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 0
   },
   "semgrep/semgrep": {
     "delta_7d": 0,
@@ -2727,7 +2727,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 73,
-    "rank_delta_7d": -1
+    "rank_delta_7d": 0
   },
   "stretchr/testify": {
     "delta_7d": 0,
@@ -2783,7 +2783,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 71,
-    "rank_delta_7d": 2
+    "rank_delta_7d": 1
   },
   "tabler/tabler-icons": {
     "delta_7d": 0,
@@ -2846,7 +2846,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 419,
-    "rank_delta_7d": 0
+    "rank_delta_7d": 1
   },
   "testing-library/react-testing-library": {
     "delta_7d": 0,
@@ -2930,7 +2930,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 219,
-    "rank_delta_7d": -2
+    "rank_delta_7d": -1
   },
   "typesense/typesense": {
     "delta_7d": 0,
@@ -2951,7 +2951,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 115,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "umami-software/umami": {
     "delta_7d": 0,
@@ -3175,7 +3175,7 @@
     "flagged": false,
     "likes": 0,
     "rank": 215,
-    "rank_delta_7d": 1
+    "rank_delta_7d": 0
   },
   "zitadel/zitadel": {
     "delta_7d": 0,
